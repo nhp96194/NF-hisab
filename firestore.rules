@@ -64,10 +64,22 @@ service cloud.firestore {
     }
 
     // foundation data: approved users can read, only admins can write
-    match /members/{id}   { allow read: if isMember() || (isMemberRole() && myMid() == id); allow write: if isAdmin(); }
+    match /members/{id} {
+      allow read: if isMember() || (isMemberRole() && myMid() == id);
+      allow create, delete: if isAdmin();
+      // a member can change ONLY their own phone, blood group, address and photo (ID card info)
+      allow update: if isAdmin() || (isMemberRole() && myMid() == id
+          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['phone','blood','addr','photo'])
+          && request.resource.data.get('phone','') is string && request.resource.data.get('phone','').size() <= 20
+          && request.resource.data.get('blood','') is string && request.resource.data.get('blood','').size() <= 3
+          && request.resource.data.get('addr','') is string && request.resource.data.get('addr','').size() <= 80
+          && request.resource.data.get('photo','') is string && request.resource.data.get('photo','').size() <= 150000);
+    }
     match /payments/{id}  { allow read: if isMember() || (isMemberRole() && resource.data.mid == myMid()); allow write: if isAdmin(); }
     match /expenses/{id}  { allow read: if isMember(); allow write: if isAdmin(); }
-    match /donations/{id} { allow read: if isMember(); allow write: if isAdmin(); }
+    match /donations/{id} { allow read: if isMember() || (isMemberRole() && resource.data.get('mid','') == myMid()); allow write: if isAdmin(); }
+    match /grants/{id}    { allow read: if isMember(); allow write: if isAdmin(); }
+    match /campaigns/{id} { allow read: if isMember() || isMemberRole(); allow write: if isAdmin(); }
 
     // public totals for linked members (no per-person data); written by admins only
     match /summary/{id} { allow read: if isMember() || isMemberRole(); allow write: if isAdmin(); }
