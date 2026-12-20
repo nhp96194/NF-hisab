@@ -637,15 +637,31 @@ $('rq').onclick=async e=>{const l=e.target.closest('[data-ml]');if(l){const id=l
  const dm=e.target.closest('[data-md]');if(dm){if(!confirm(lang==='bn'?'এই অনুরোধ বাতিল করবেন?':'Decline this request?'))return;try{await db.doc('requests/'+dm.dataset.md).delete()}catch(x){alert('Could not save: '+(x.message||x.code))}return}
  const b=e.target.closest('[data-rs]');if(!b)return;try{await db.doc('requests/'+b.dataset.id).update({status:b.dataset.rs})}catch(x){alert('Could not save: '+(x.message||x.code))}};
 const TT={dash:'Nirbhorota Foundation',mem:'Members',entry:'Entry Form',exp:'Khoroch',hist:'Lenden History',inv:'Invoice',camp:'Campaigns',me:'My Profile'};
-let navPop=0,lastH=null;
+/* back button: any page -> one back goes to the dashboard (home), another back leaves the app.
+   history stack is kept at: [guard] [home] [current page]; pages replace each other instead of piling up */
+let navPop=0,lastH=null,onBase=true,skipPop=0;
+const baseV=()=>role==='member'?'me':'dash',baseKey=()=>baseV()+'|'+(baseV()==='me'?'home':'');
+const baseSt=()=>({v:baseV(),s:null,m:null,i:null});
 const hKey=()=>V+'|'+(V==='me'?mpTab:(campSel||''));
 const hState=()=>({v:V,s:V==='me'?mpTab:(campSel||null),m:ivMode||null,i:ivMem||null});
-function hPush(){if(navPop)return;const k=hKey();if(k===lastH)return;if(lastH===null){const b0=role==='member'?'me':'dash';try{history.replaceState({v:b0,s:null,m:null,i:null},'')}catch(e){}lastH=b0+'|'+(b0==='me'?'home':'');if(k===lastH)return}lastH=k;try{history.pushState(hState(),'')}catch(e){}}
-addEventListener('popstate',e=>{const open=[...document.querySelectorAll('[id$="mod"]')].filter(x=>!x.hidden);
+const stKey=st=>st.v+'|'+(st.s||(st.v==='me'?'home':''));
+const openMods=()=>[...document.querySelectorAll('[id$="mod"]')].filter(x=>!x.hidden);
+function hPush(){if(navPop)return;const k=hKey();if(k===lastH)return;
+ try{
+  if(lastH===null){history.replaceState({g:1},'');history.pushState(baseSt(),'');lastH=baseKey();onBase=true;if(k===lastH)return}
+  if(k===baseKey()){lastH=k;if(!onBase){onBase=true;skipPop=1;history.back()}return}
+  lastH=k;if(onBase){history.pushState(hState(),'');onBase=false}else history.replaceState(hState(),'')
+ }catch(e){}}
+addEventListener('popstate',e=>{if(skipPop){skipPop=0;return}
+ const st=e.state||{},open=openMods();
+ if(st.g){ /* back from home */
+  if(open.length){open.forEach(x=>x.hidden=true);try{history.pushState(baseSt(),'')}catch(_){}return}
+  try{history.back()}catch(_){}return}
+ if(!st.v)return;
  if(open.length){open.forEach(x=>x.hidden=true);try{history.pushState(hState(),'')}catch(_){}return}
- const st=e.state;if(!st||!st.v)return;navPop=1;
+ navPop=1;
  try{if(st.v==='me'){mpTab=st.s||'home';mpSync();renderMe();scrollTo(0,0)}else if(st.v==='camp')showCamp(st.s);else if(st.v==='inv')showInv(st.m,st.i);else{const b=document.querySelector('.nv[data-v='+st.v+']');if(b)b.click()}}finally{navPop=0}
- lastH=st.v+'|'+(st.s||(st.v==='me'?'home':''))});
+ lastH=stKey(st);onBase=lastH===baseKey()});
 document.querySelectorAll('.nv').forEach(b=>b.onclick=()=>{V=b.dataset.v;document.querySelectorAll('.nv').forEach(x=>{x.classList.toggle('on',x===b);x.setAttribute('aria-current',x===b?'page':'false')});
  Object.keys(TT).forEach(k=>$('s'+k).hidden=k!==V);if(clrSearch())render();$('ttl').textContent=TT[V];$('hr').style.display=V==='dash'?'':'none';localize();scrollTo(0,0);if(V==='dash')playDash();if(V==='me')playMe();hPush()});
 document.querySelectorAll('.et').forEach(b=>b.onclick=()=>{document.querySelectorAll('.et').forEach(x=>x.classList.toggle('on',x===b));$('fm').hidden=b.dataset.f!=='fm';$('fc').hidden=b.dataset.f!=='fc';$('fd').hidden=b.dataset.f!=='fd';$('fg').hidden=b.dataset.f!=='fg'});
