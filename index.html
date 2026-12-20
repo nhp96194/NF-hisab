@@ -426,7 +426,7 @@ input[type=date],input[type=month]{cursor:pointer}
 .idb1 .qr img,.idb1 .qr canvas{width:100%!important;height:100%!important;display:block}
 .idb1 .qr canvas{display:none}.idb1 .qr img{display:block}
 .idb1 .vb{left:188px;top:642px;width:3px;height:112px;background:#0b3b86}
-.idb1 .sl{left:210px;top:646px;right:90px;font-size:28px;font-weight:800;font-style:italic;color:#0b3b86;line-height:1.3}
+.idb1 .sl{left:210px;top:642px;height:112px;display:flex;align-items:center;right:90px;font-size:30px;font-weight:800;font-style:italic;color:#0b3b86;line-height:1.3}
 .idb1 .ft{left:34px;right:20px;bottom:14px;display:grid;grid-template-columns:1fr;row-gap:6px;color:#fff;font-size:21px;font-weight:600}
 .idb1 .ft div{display:flex;gap:10px;align-items:center;white-space:nowrap;overflow:hidden}
 .idb1 .ft b{flex:none;font-size:21px}
@@ -1205,7 +1205,7 @@ function renderMe(){if(role!=='member')return;const el=$('sme');
  el.innerHTML=`<div class="mp" data-t="${mpTab}"><div class="mp-pg${mpAnim?' mp-in':''}">${pg}</div></div>`;
  el.querySelectorAll('.mp-pg>*').forEach((x,i)=>x.style.setProperty('--i',i));mpAnim=0;if(mpTab==='id'){idAfter(el);idBind(el,'im',()=>MYM)}localize()}
 /* ---- member ID card ---- */
-const FC={addr:'সখিপুর, টাঙ্গাইল',mail:'nirbhorotafoundation0@gmail.com',slogan:'একসাথে ভালো আগামির জন্য'},BLD=['A+','A-','B+','B-','O+','O-','AB+','AB-'];
+const FC={addr:'সখিপুর, টাঙ্গাইল',mail:'nirbhorotafoundation0@gmail.com',slogan:'মানুষের পাশে, মানবতার সাথে',pledge:'সেবাই আমাদের অঙ্গীকার'},BLD=['A+','A-','B+','B-','O+','O-','AB+','AB-'];
 let idDraft=null,idMid=null,IDQR='https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js';
 const idBn=s=>String(s).replace(/\d/g,d=>'০১২৩৪৫৬৭৮৯'[d]);
 const IDMO=['জানুয়ারি','ফেব্রুয়ারি','মার্চ','এপ্রিল','মে','জুন','জুলাই','আগস্ট','সেপ্টেম্বর','অক্টোবর','নভেম্বর','ডিসেম্বর'];
@@ -1230,7 +1230,7 @@ function idCardHtml(m){
  <div class="a pill" style="top:372px">সদস্যের জন্য নির্দেশনা</div>
  <div class="a ck"><div><i></i><span>এই পরিচয়পত্রটি অ-হস্তান্তরযোগ্য।</span></div><div><i></i><span>সকল কার্যক্রমে এই কার্ড প্রদর্শন করুন।</span></div><div><i></i><span>কার্ডের অপব্যবহার কঠোরভাবে নিষিদ্ধ।</span></div><div><i></i><span>কার্ড হারালে/নষ্ট হলে, দ্রুত আমাদের সাথে যোগাযোগ করুন।</span></div></div>
  <div class="a qr idqr" data-t="Nirbhorota Foundation | ${esc(idNo(m))} | ${esc(m.name||'')}"></div><i class="a vb"></i>
- <div class="a sl">চলুন, একসাথে গড়ে তুলি একটি উন্নত সমাজ</div>
+ <div class="a sl">${FC.pledge}</div>
  <div class="a ft"><div><b>✉</b>${FC.mail}</div><div><b>⌖</b>${FC.addr}</div></div></div>`;
  return {front,back}}
 const idPair=m=>{const c=idCardHtml(m);return `<div class="idpair"><div class="idw">${c.front}</div><div class="idw">${c.back}</div></div>`};
