@@ -48,7 +48,7 @@ main{min-width:0}
 .tw{overflow-x:auto}table{width:100%;border-collapse:collapse}
 th,td{text-align:left;padding:12px 8px;border-bottom:1px solid var(--bd);white-space:nowrap}
 th{color:var(--mu);font-weight:600;font-size:12px}tr:last-child td{border:0}
-.nm{display:flex;align-items:center;gap:10px}.nm i{width:34px;height:34px;border-radius:50%;background:var(--ic);display:grid;place-items:center;font-style:normal;font-weight:700;color:var(--g3)}
+.nm{display:flex;align-items:center;gap:10px}.plk{cursor:pointer}.plk .pn{font-weight:700;color:var(--g3);text-decoration:underline;text-decoration-color:transparent;transition:.15s}.plk:hover .pn,.plk:focus-visible .pn{text-decoration-color:currentColor}.nm i{overflow:hidden}#sprof .pfb .btn{white-space:nowrap;flex:1 1 auto}#sprof .stats{grid-auto-rows:auto}#sprof .sc{min-height:0}.nm i{width:34px;height:34px;border-radius:50%;background:var(--ic);display:grid;place-items:center;font-style:normal;font-weight:700;color:var(--g3)}
 .tag{padding:3px 10px;border-radius:99px;font-size:12px;font-weight:600;background:var(--ic)}.tag.p{background:var(--lm);color:#052a14}.tag.d{background:var(--rd);color:#fff}.tag.h{background:#ffd9a0;color:#5a3500}
 .ok{color:var(--g3)}.bad{color:var(--rd)}
 input,select{font:inherit;color:var(--tx);background:var(--bg);border:1px solid transparent;border-radius:12px;padding:11px 14px;min-width:0}
@@ -394,12 +394,12 @@ input[type=date],input[type=month]{cursor:pointer}
 /* ---- member ID card ---- */
 .idpair{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,340px));gap:16px;justify-content:center;margin:6px 0 14px}
 .idw{position:relative;width:100%;max-width:340px;margin:0 auto;height:540px}
-.idw>.idc{position:absolute;left:0;top:0;transform-origin:0 0}
-.idc{width:540px;height:860px;border-radius:36px;overflow:hidden;position:relative;box-sizing:border-box;font-family:inherit;color:#0b2a63;box-shadow:0 6px 22px rgba(0,0,0,.18);background:#fff;line-height:1.25}
-.idc *{box-sizing:border-box}.idc{text-align:left}
-.idc svg.bg{position:absolute;left:0;top:0;width:540px;height:860px}
-.idc .a{position:absolute}
-.idc .f1{background:linear-gradient(160deg,#fff 0%,#eef4fc 60%,#e3edfa 100%)}
+.idw>.nfc{position:absolute;left:0;top:0;transform-origin:0 0}
+.nfc{width:540px;height:860px;border-radius:36px;overflow:hidden;position:relative;box-sizing:border-box;font-family:inherit;color:#0b2a63;box-shadow:0 6px 22px rgba(0,0,0,.18);background:#fff;line-height:1.25}
+.nfc *{box-sizing:border-box}.nfc{text-align:left}
+.nfc svg.bg{position:absolute;left:0;top:0;width:540px;height:860px}
+.nfc .a{position:absolute}
+.nfc .f1{background:linear-gradient(160deg,#fff 0%,#eef4fc 60%,#e3edfa 100%)}
 .idf1 .lg{left:46px;top:34px;width:120px;height:130px;object-fit:contain}
 .idf1 .vl{left:178px;top:42px;width:3px;height:122px;background:#1b7a2e}
 .idf1 .t1{left:204px;top:22px;font-size:68px;font-weight:800;color:#0b4aa0;white-space:nowrap}
@@ -407,13 +407,13 @@ input[type=date],input[type=month]{cursor:pointer}
 .idf1 .t3{left:206px;top:166px;font-size:22px;font-style:italic;color:#12285a;white-space:nowrap}
 .idf1 .ban{left:0;right:0;top:232px;height:62px;color:#fff;font-size:42px;font-weight:800;text-align:center;line-height:62px;white-space:nowrap}
 .idf1 .ln{top:256px;height:3px;background:#fff;opacity:.9;width:60px}
-.idf1 .ph{left:150px;top:306px;width:240px;height:260px;border:4px solid #1b5fc0;border-radius:20px;overflow:hidden;background:#dbe9fb}
+.idf1 .ph{left:160px;top:304px;width:220px;height:240px;border:4px solid #1b5fc0;border-radius:20px;overflow:hidden;background:#dbe9fb}
 .idf1 .ph img{width:100%;height:100%;object-fit:cover;display:block}
-.idf1 .rows{left:38px;right:24px;top:578px;display:grid;grid-template-columns:172px 20px 1fr;grid-auto-rows:32px;font-size:25px;font-weight:700;align-items:center;white-space:nowrap}
+.idf1 .rows{left:38px;right:24px;top:556px;display:grid;grid-template-columns:172px 20px 1fr;grid-auto-rows:31px;font-size:25px;font-weight:700;align-items:center;white-space:nowrap}
 .idf1 .rows .k{color:#0b3b86}.idf1 .rows .c{color:#0b2a63}.idf1 .rows .v{color:#10141c;font-weight:700;overflow:hidden;text-overflow:ellipsis;font-size:25px}
 .idf1 .rows .v.id{color:#0b3b86;font-size:29px;font-weight:800}
 .idf1 .sig{right:36px;bottom:74px;width:210px;border-top:2px solid #1b5fc0;padding-top:4px;font-size:22px;font-weight:700;color:#0b3b86;text-align:center;background:none;z-index:2}
-.idf1 .seal{left:30px;top:744px;width:108px;height:108px;z-index:2}
+.idf1 .seal{left:30px;top:748px;width:108px;height:108px;z-index:2}
 .idb1 .h1{left:0;right:0;top:34px;text-align:center;color:#fff;font-size:60px;font-weight:800;white-space:nowrap}
 .idb1 .h2{left:0;right:0;top:112px;text-align:center;color:#fff;font-size:26px;font-style:italic}
 .idb1 .pill{left:34px;padding:6px 26px;border-radius:30px;background:#0b3b86;color:#fff;font-size:30px;font-weight:800;white-space:nowrap}
@@ -464,6 +464,7 @@ input[type=date],input[type=month]{cursor:pointer}
 <div class="row admin" style="gap:12px;margin-bottom:16px"><button class="btn et on" data-f="fm">১. Notun member</button><button class="btn et" data-f="fc">২. Chada joma</button><button class="btn et" data-f="fd">3. Donation received</button><button class="btn et" data-f="fg">4. Donation given</button></div>
 <div class="two admin"><div class="card" id="fm"><h2>১. Notun member</h2><p class="sub">Member-er tothyo dile dashboard-e jog hoye jabe</p>
 <div class="row"><label class="f"><span>Member-er naam *</span><input id="fn" autocomplete="name" placeholder="jemon: Rahim Uddin"></label><label class="f"><span>Phone</span><input id="fp" type="tel" autocomplete="tel" placeholder="01XXXXXXXXX"></label></div>
+<div class="row"><label class="f"><span>Father's name</span><input id="ffn" maxlength="60" autocomplete="off"></label><label class="f"><span>Mother's name</span><input id="fmn" maxlength="60" autocomplete="off"></label></div><div class="row"><label class="f"><span>Address</span><input id="fad" maxlength="80" autocomplete="street-address" placeholder="Village / Upazila / District"></label><label class="f"><span>Country (now living in)</span><input id="fco" maxlength="40" placeholder="Bangladesh"></label></div><div class="row"><label class="f"><span>Blood group</span><select id="fbl"><option value="">—</option><option>A+</option><option>A-</option><option>B+</option><option>B-</option><option>O+</option><option>O-</option><option>AB+</option><option>AB-</option></select></label><div class="f"><span>Profile photo</span><div class="idpe" style="margin:0"><div class="pv" id="fphv"></div><div class="bt"><label class="btn g" style="cursor:pointer;margin:0">Choose photo<input type="file" accept="image/*" id="fphf" hidden></label><button class="btn g" type="button" id="fphr" hidden>Remove photo</button></div></div></div></div>
 <div class="row"><label class="f"><span>Masik chada (৳) *</span><input id="fa" type="number" inputmode="numeric" min="1" placeholder="100"></label><label class="f"><span>Joining month *</span><input id="fjm" type="month"></label></div><p class="lbl" style="margin:-2px 0 10px">Choose the month this member joins. A one-time admission fee of ৳100 is collected now. Monthly chada starts from the month after joining; every later month without payment shows as due. Earlier members keep their own start (June 2026).</p><p class="lbl" style="margin:0 0 10px">Standard monthly contribution is ৳100.</p>
 <div class="row"><label class="f"><span>Amount paid now (৳, optional)</span><input id="fpa" type="number" inputmode="numeric" min="0" placeholder="0"></label></div><div class="row"><label class="f"><span>Collected by *</span><input id="fby" list="bylist" autocomplete="off" placeholder="Select or type a name"></label></div><div id="fpv" class="row" style="gap:6px;margin:0 0 12px"></div><button class="btn" id="fsave">Member save korun</button><div id="fid" class="idc" hidden><div class="lbl">New member ID</div><div class="idn" id="fidn"></div><b id="fidname"></b><p class="sub" style="margin:8px 0 0">Give this ID to the member. It is needed when the monthly fee is paid.</p></div></div>
 <div class="card" id="fc" hidden><h2>২. Chada joma</h2><p class="sub">Member select kore poriman din</p>
@@ -475,6 +476,7 @@ input[type=date],input[type=month]{cursor:pointer}
 <section id="shist" hidden><div class="ht2"><button data-h="tx" class="on">Transactions</button><button data-h="sh">Contribution Sheet</button><button data-h="dn">Donation</button></div><div class="card" id="h-tx"><h2>Lenden History</h2><p class="sub">Sob chada o khoroch</p><div class="tw"><table><thead><tr><th>Tarikh</th><th>Dhoron</th><th>Biboron</th><th>Poriman</th></tr></thead><tbody id="hb"></tbody></table></div></div>
 <div class="card" id="h-dn" hidden><div class="ch" style="margin-bottom:14px"><div><h2>Donation</h2><p class="sub" id="donsub"></p></div></div><div style="display:flex;gap:10px;margin:0 0 16px"><button class="btn g" id="doninv" style="flex:1">Invoices</button><button class="btn g" id="doncp" style="flex:1">Campaigns</button><button class="btn admin" id="donadd" style="flex:1">+ Add</button></div><div class="dnw"><button id="dnTa" class="on">Donations received</button><button id="dnTb">Donations given</button></div><div id="dnA"><div id="donlist"></div></div><div id="dnB" hidden><div id="grlist"></div></div></div>
 <div class="card" id="h-sh" hidden><div class="ch"><div><h2>Contribution Sheet</h2><p class="sub" id="shsub"></p></div><div class="row" id="shbar" style="margin:0;flex-wrap:nowrap"><select id="shy" aria-label="Year" style="min-width:90px"></select><button class="btn g" id="shinv">Invoices</button><button class="btn g" id="shjpg">JPEG</button><button class="btn g" id="shpdf">PDF</button><button class="btn g" id="shcsv">CSV</button></div></div><div class="shw" id="shs"></div><div class="lg" style="flex-wrap:wrap;gap:12px;margin-top:12px"><span><i style="background:var(--cok)"></i>Paid</span><span><i style="background:var(--cwn)"></i>Partial</span><span><i style="background:var(--cbd)"></i>Due</span><span><i style="background:var(--ic)"></i>Not applicable</span></div></div></section>
+<section id="sprof" hidden></section>
 <section id="sinv" hidden><div class="card noprint"><div class="ch"><div><h2>Invoice</h2><p class="sub" id="invm"></p></div><button class="btn g" id="ivback">Back</button></div>
 <div class="gt2"><button data-i="stmt">Statement</button><button data-i="exp">Expenses</button><button data-i="don">Donations</button><button data-i="list">Paid / Due</button><button data-i="all">All invoices</button><button data-i="due">Due only</button><button data-i="note">Notice</button><button data-i="member" id="ivm" hidden>Member invoice</button><button data-i="welcome" id="ivw" hidden>Welcome invoice</button><button data-i="receipt" id="ivr" hidden>Payment receipt</button><button data-i="voucher" id="ivv" hidden>Expense voucher</button><button data-i="donation" id="ivd" hidden>Donation receipt</button></div>
 <input id="ivq" type="search" aria-label="Search member" placeholder="Search name or ID" autocomplete="off" hidden style="width:100%;margin:0 0 12px"><div class="gt2" id="ivlf" hidden><button data-lf="all">All</button><button data-lf="due">Due</button><button data-lf="paid">Paid</button></div>
@@ -492,7 +494,7 @@ const $=id=>document.getElementById(id);
 let D=[];const START='2026-06';const ADM=100;
 const stMonth=(m,mo)=>{let x=m.since||START;if(m.adm&&!m.adm2)x=pmo(x,1);return x<START?START:x};
 const joinedBy=(m,mo)=>(m.since||START)<=mo;
-let mpTab='home',mpAnim=0,MD=[],AD=[],G=[],CD=[],CG=[],CP=[],campSel=null,dnTab='in';
+let profSel=null,profEdit=0,mpTab='home',mpAnim=0,MD=[],AD=[],G=[],CD=[],CG=[],CP=[],campSel=null,dnTab='in';
 const stopped=(m,mo)=>(!!m.stop&&mo>m.stop)||(m.gaps||[]).some(g=>{const x=g.split('|');return mo>=x[0]&&mo<=x[1]});
 const activeIn=(m,mo)=>joinedBy(m,mo)&&!stopped(m,mo);
 const needIn=(m,mo)=>stopped(m,mo)?0:(+m.amount||0);
@@ -592,7 +594,7 @@ function render(){
  const q=($('q').value||'').toLowerCase(),srt=[...M].sort((a,b)=>(a.name||'').localeCompare(b.name||'')).filter(m=>((m.name||'')+' '+(m.code||'')).toLowerCase().includes(q));
  $('mb').innerHTML=srt.map(m=>{const p=paid(m,mo),n=needIn(m,mo),ok=n>0&&p>=n;let due=0;const [sy,sm]=stMonth(m,mo).split('-').map(Number),[cy,cm]=capMo(m,mo).split('-').map(Number);
   for(let y=sy,mm=sm;y*12+mm<=cy*12+cm;mm++){if(mm>12){mm=1;y++}due+=Math.max(0,needIn(m,y+'-'+String(mm).padStart(2,'0'))-paid(m,y+'-'+String(mm).padStart(2,'0')))}
-  return `<tr><td><div class="nm"><i>${esc((m.name||'?')[0].toUpperCase())}</i><div>${esc(m.name)}<div class="lbl">${m.code?`<span class="tag" style="font-weight:700">ID ${esc(m.code)}</span> `:''}${esc(m.phone)}</div></div></div></td><td>${tk(need(m))}</td>
+  return `<tr><td><div class="nm plk" data-prof="${m.id}" role="link" tabindex="0"><i>${m.photo?`<img src="${esc(m.photo)}" alt="" style="width:100%;height:100%;object-fit:cover;border-radius:50%">`:esc((m.name||'?')[0].toUpperCase())}</i><div><span class="pn">${esc(m.name)}</span><div class="lbl">${m.code?`<span class="tag" style="font-weight:700">ID ${esc(m.code)}</span> `:''}${esc(m.phone)}</div></div></div></td><td>${tk(need(m))}</td>
   <td>${legAdm(m,mo)?'<span class="tag p">Admission</span>':stopped(m,mo)?'<span class="tag">Chada bondho</span>':!joinedBy(m,mo)?'<span class="tag">Not joined yet</span>':ok?'<span class="tag p">Joma hoyeche</span>':p?`<span class="tag h">${tk(p)} joma</span>`:'<span class="tag d">Baki</span>'}</td><td class="${due?'bad':'ok'}"><b>${tk(due)}</b></td>
   <td><button class="btn g" data-inv="${m.id}">Invoice</button> ${canW?`<button class="btn g" data-pay="${m.id}">${ok?'+ Aro':'Chada nin'}</button> <button class="btn g" data-edit="${m.id}">Edit</button>`:''}</td></tr>`}).join('')||'<tr><td colspan="5"><div class="emp"><p>Ekhono kono member nai.</p>'+(canW?'<button class="btn" data-go="entry">Prothom member jog korun</button>':'')+'</div></td></tr>';
  $('eb').innerHTML=[...E].sort((a,b)=>(b.date||'').localeCompare(a.date||'')).map(e=>`<tr><td>${esc(e.date)}</td><td>${esc(e.desc)}</td><td><b>${tk(e.amt)}</b></td><td><button class="btn g" data-vou="${e.id}">Voucher</button> ${canW?`<button class="btn g" data-dele="${e.id}" aria-label="Khoroch muchun">✕</button>`:''}</td></tr>`).join('')||'<tr><td colspan="4" class="lbl">Kono khoroch nai.</td></tr>';
@@ -629,10 +631,10 @@ function localize(){document.documentElement.lang=lang;document.title=lang==='bn
  document.documentElement.style.setProperty('--l1',lang==='bn'?'"মাসিক: "':'"Monthly: "');document.documentElement.style.setProperty('--l2',lang==='bn'?'"বাকি: "':'"Due: "');
  document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===lang));
  const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT),ns=[];let n;while(n=w.nextNode())ns.push(n);
- ns.forEach(n=>{const p=n.parentElement;if(!p||/^(SCRIPT|STYLE)$/.test(p.tagName)||p.closest('.nt,.nb,.idc'))return;if(n._o===undefined)n._o=n.nodeValue;n.nodeValue=L(n._o,p.classList.contains('tag')?'tag:':'')});
+ ns.forEach(n=>{const p=n.parentElement;if(!p||/^(SCRIPT|STYLE)$/.test(p.tagName)||p.closest('.nt,.nb,.nfc'))return;if(n._o===undefined)n._o=n.nodeValue;n.nodeValue=L(n._o,p.classList.contains('tag')?'tag:':'')});
  document.querySelectorAll('[placeholder],[aria-label]').forEach(e=>['placeholder','aria-label'].forEach(a=>{if(!e.hasAttribute(a))return;const k='_o'+a;if(e[k]===undefined)e[k]=e.getAttribute(a);e.setAttribute(a,L(e[k]))}))}
 $('mlogo').src=document.querySelector('.logo img').src;{const fl=document.createElement('link');fl.rel='icon';fl.href=document.querySelector('.logo img').src;document.head.appendChild(fl)}{const bl=$('bootlogo');bl.onload=()=>bl.classList.add('on');bl.src=document.querySelector('.logo img').src}
-const _r=render;render=function(){_r();$('hr').style.display=V==='dash'?'':'none';renderMe();syncSummary();byRefresh();tagDash();donRender();campRender();if(V==='inv')invRender();ppvRender();sheetRender();fpvRender();localize()};
+const _r=render;render=function(){_r();$('hr').style.display=V==='dash'?'':'none';renderMe();syncSummary();byRefresh();tagDash();donRender();campRender();if(V==='inv')invRender();if(V==='prof')profRender();ppvRender();sheetRender();fpvRender();localize()};
 const _cf=window.confirm.bind(window);window.confirm=m=>_cf(L(String(m)));
 document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>{lang=b.dataset.l;try{localStorage.setItem('lang',lang)}catch(e){}render()});
 Object.assign(DICT,{'not counted':['not counted','গণনায় নেই'],'No monthly amount':['No monthly amount','মাসিক চাঁদা নেই'],'Joins later':['Joins later','পরের মাসে যোগ দেবে'],'Contribution stopped':['Contribution stopped','চাঁদা বন্ধ আছে'],'month due':['month due','মাস বাকি'],'months due':['months due','মাস বাকি'],'Admins':['Admins','অ্যাডমিন'],'Viewers':['Viewers','ভিউয়ার'],'Owner':['Owner','মালিক'],'Admin':['Admin','অ্যাডমিন'],'Make viewer':['Make viewer','ভিউয়ার করুন'],'Make admin':['Make admin','অ্যাডমিন করুন'],'No viewers yet.':['No viewers yet.','এখনো কোনো ভিউয়ার নেই।'],'People with admin access. They can view, add and edit data.':['People with admin access. They can view, add and edit data.','যাদের অ্যাডমিন অ্যাক্সেস আছে। তারা তথ্য দেখতে, যোগ ও সম্পাদনা করতে পারেন।'],'People with view-only access. They can see the data but cannot change it.':['People with view-only access. They can see the data but cannot change it.','যাদের শুধু দেখার অনুমতি আছে। তারা তথ্য দেখতে পারেন, বদলাতে পারেন না।'],'Approving a request gives that person access. Decline removes it.':['Approving a request gives that person access. Decline removes it.','অনুরোধ অনুমোদন করলে ওই ব্যক্তি অ্যাক্সেস পাবেন। প্রত্যাখ্যান করলে অনুরোধ বাতিল হবে।'],'You do not have access yet.':['You do not have access yet.','আপনার এখনো অ্যাক্সেস নেই।'],'You do not have access yet. Send a request and the foundation owner will review it.':['You do not have access yet. Send a request and the foundation owner will review it.','আপনার এখনো অ্যাক্সেস নেই। অনুরোধ পাঠান, ফাউন্ডেশনের মালিক দেখে সিদ্ধান্ত নেবেন।'],'Approved as viewer. Reload the page to see the data.':['Approved as viewer. Reload the page to see the data.','ভিউয়ার হিসেবে অনুমোদিত। তথ্য দেখতে পেজটি রিলোড করুন।'],'Approve as admin':['Approve as admin','অ্যাডমিন হিসেবে অনুমোদন'],'Viewer only':['Viewer only','শুধু দেখার অনুমতি'],'Viewer':['Viewer','ভিউয়ার'],'Continue with Google':['Continue with Google','Google দিয়ে চালিয়ে যান'],'Secure sign-in with Google':['Secure sign-in with Google','Google দিয়ে নিরাপদ সাইন ইন'],'Hello!':['Hello!','স্বাগতম!'],'Welcome to Nirbhorota Foundation':['Welcome to Nirbhorota Foundation','নির্ভরতা ফাউন্ডেশনে স্বাগতম'],'Login':['Login','লগইন'],'Sign up':['Sign up','সাইন আপ'],'Requests':['Requests','অনুরোধ'],'Close':['Close','বন্ধ করুন'],
@@ -680,14 +682,14 @@ document.querySelectorAll('#rqt button').forEach(b=>b.onclick=()=>{setRt(b.datas
 $('rq').onclick=async e=>{const l=e.target.closest('[data-ml]');if(l){const id=l.dataset.ml,r=REQ.find(x=>x.id===id),m=r&&M.find(x=>String(x.code)===String(r.code));if(!m)return alert('No member with this ID');try{{const pf=await ME.profiles([id]);const q=REQ.find(x=>x.id===id)||{},pp=pf[id]||{};await db.doc('memberLogins/'+id).set({role:'member',mid:m.id,code:String(m.code||''),name:m.name||'',email:pp.email||q.email||'',phone:q.phone||m.phone||'',at:new Date().toISOString()})}await db.doc('requests/'+id).update({status:'linked',mid:m.id});logAct('edit','roles',m.name+' · member link')}catch(x){alert('Could not save: '+(x.message||x.code))}return}
  const dm=e.target.closest('[data-md]');if(dm){if(!confirm(lang==='bn'?'এই অনুরোধ বাতিল করবেন?':'Decline this request?'))return;try{await db.doc('requests/'+dm.dataset.md).delete()}catch(x){alert('Could not save: '+(x.message||x.code))}return}
  const b=e.target.closest('[data-rs]');if(!b)return;try{await db.doc('requests/'+b.dataset.id).update({status:b.dataset.rs})}catch(x){alert('Could not save: '+(x.message||x.code))}};
-const TT={dash:'Nirbhorota Foundation',mem:'Members',entry:'Entry Form',exp:'Khoroch',hist:'Lenden History',inv:'Invoice',camp:'Campaigns',me:'My Profile'};
+const TT={dash:'Nirbhorota Foundation',mem:'Members',entry:'Entry Form',exp:'Khoroch',hist:'Lenden History',inv:'Invoice',camp:'Campaigns',prof:'Member profile',me:'My Profile'};
 /* back button: any page -> one back goes to the dashboard (home), another back leaves the app.
    history stack is kept at: [guard] [home] [current page]; pages replace each other instead of piling up */
 let navPop=0,lastH=null,onBase=true,skipPop=0;
 const baseV=()=>role==='member'?'me':'dash',baseKey=()=>baseV()+'|'+(baseV()==='me'?'home':'');
 const baseSt=()=>({v:baseV(),s:null,m:null,i:null});
-const hKey=()=>V+'|'+(V==='me'?mpTab:(campSel||''));
-const hState=()=>({v:V,s:V==='me'?mpTab:(campSel||null),m:ivMode||null,i:ivMem||null});
+const hKey=()=>V+'|'+(V==='me'?mpTab:V==='prof'?(profSel||''):(campSel||''));
+const hState=()=>({v:V,s:V==='me'?mpTab:V==='prof'?(profSel||null):(campSel||null),m:ivMode||null,i:ivMem||null});
 const stKey=st=>st.v+'|'+(st.s||(st.v==='me'?'home':''));
 const openMods=()=>[...document.querySelectorAll('[id$="mod"]')].filter(x=>!x.hidden);
 function hPush(){if(navPop)return;const k=hKey();if(k===lastH)return;
@@ -704,7 +706,7 @@ addEventListener('popstate',e=>{if(skipPop){skipPop=0;return}
  if(!st.v)return;
  if(open.length){open.forEach(x=>x.hidden=true);try{history.pushState(hState(),'')}catch(_){}return}
  navPop=1;
- try{if(st.v==='me'){mpTab=st.s||'home';mpSync();renderMe();scrollTo(0,0)}else if(st.v==='camp')showCamp(st.s);else if(st.v==='inv')showInv(st.m,st.i);else{const b=document.querySelector('.nv[data-v='+st.v+']');if(b)b.click()}}finally{navPop=0}
+ try{if(st.v==='me'){mpTab=st.s||'home';mpSync();renderMe();scrollTo(0,0)}else if(st.v==='camp')showCamp(st.s);else if(st.v==='prof')showProf(st.s);else if(st.v==='inv')showInv(st.m,st.i);else{const b=document.querySelector('.nv[data-v='+st.v+']');if(b)b.click()}}finally{navPop=0}
  lastH=stKey(st);onBase=lastH===baseKey()});
 document.querySelectorAll('.nv').forEach(b=>b.onclick=()=>{V=b.dataset.v;document.querySelectorAll('.nv').forEach(x=>{x.classList.toggle('on',x===b);x.setAttribute('aria-current',x===b?'page':'false')});
  Object.keys(TT).forEach(k=>$('s'+k).hidden=k!==V);if(clrSearch())render();$('ttl').textContent=TT[V];$('hr').style.display=V==='dash'?'':'none';localize();scrollTo(0,0);if(V==='dash')playDash();if(V==='me')playMe();hPush()});
@@ -1030,7 +1032,7 @@ $('esave').onclick=async()=>{const n=$('emn').value.trim(),a=+$('ema').value;if(
  try{await db.doc('members/'+eId).update({name:n,phone:$('emp').value.trim(),amount:a,since:sm});logAct('edit','members',n+' · ID '+((M.find(x=>x.id===eId)||{}).code||''));$('emod').hidden=true;alert('Member updated ✔')}catch(e){alert('Could not save: '+(e.message||e.code))}};
 $('edel').onclick=async()=>{if(!confirm('Ei member muchte chan? (Ager joma-r record thakbe)'))return;await wd('members',eId);$('emod').hidden=true};
 {let _lm=$('mon').value;const onMon=()=>{if($('mon').value===_lm)return;_lm=$('mon').value;render();if(V==='dash')playDash()};$('mon').addEventListener('change',onMon);$('mon').addEventListener('input',onMon)}
-document.addEventListener('click',e=>{const i=e.target;if(!i||i.tagName!=='INPUT'||(i.type!=='date'&&i.type!=='month')||i.readOnly||i.disabled||!i.showPicker)return;if(e.offsetX>i.clientWidth-34)return;try{i.showPicker()}catch(x){}});$('q').oninput=render;
+document.addEventListener('click',e=>{const i=e.target;if(!i||i.tagName!=='INPUT'||(i.type!=='date'&&i.type!=='month')||i.readOnly||i.disabled||!i.showPicker)return;if(e.offsetX>i.clientWidth-34)return;try{i.showPicker()}catch(x){}});$('q').oninput=render;$('mb').addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.dataset&&e.target.dataset.prof){e.preventDefault();showProf(e.target.dataset.prof)}});
 let tt;function toast(m,bad){let t=$('toast');if(!t){t=document.createElement('div');t.id='toast';t.setAttribute('role','status');document.body.appendChild(t)}t.textContent=m.replace(' ✔','');t.style.background=bad?'#b3261e':'#0b100d';t.hidden=false;clearTimeout(tt);tt=setTimeout(()=>t.hidden=true,3200)}
 window.alert=m=>{m=L(String(m));toast(m,!/✔/.test(m))};
 document.addEventListener('click',e=>{const g=e.target.closest('[data-go]');if(g)document.querySelector('.nv[data-v='+g.dataset.go+']').click()});
@@ -1066,14 +1068,17 @@ function welcomeHTML(){const real=M.find(x=>x.id===ivMem),m=real||lastWelcome;if
 function csvWelcome(){const m=M.find(x=>x.id===ivMem)||lastWelcome;if(!m)return;const q=csvq,h=[L('ID'),L('Name'),L('Phone'),L('Admission fee'),L('Monthly contribution'),L('Membership starts')],r=[m.code||'',m.name,m.phone||'',m.adm||0,need(m),stMonth(m,today.slice(0,7))];dl('welcome-'+(m.code||'member')+'.csv','\ufeff'+[h,r].map(x=>x.map(q).join(',')).join('\r\n'))}
 const FEE=100;$('fa').value=FEE;
 Object.assign(DICT,{'Amount paid now (৳, optional)':['Amount paid now (৳, optional)','এখন যত টাকা দিলেন (৳, ঐচ্ছিক)'],'Standard monthly contribution is ৳100.':['Standard monthly contribution is ৳100.','নির্ধারিত মাসিক চাঁদা ১০০ টাকা।'],'Some members have a monthly fee other than ৳100.':['Some members have a monthly fee other than ৳100.','কিছু সদস্যের মাসিক চাঁদা ১০০ টাকা নয়।'],'Set all to ৳100':['Set all to ৳100','সবাইকে ১০০ টাকা করুন'],'Set the monthly contribution of all members to ৳100?':['Set the monthly contribution of all members to ৳100?','সব সদস্যের মাসিক চাঁদা ১০০ টাকা করবেন?'],'All members now pay ৳100 per month ✔':['All members now pay ৳100 per month ✔','সব সদস্য এখন মাসে ১০০ টাকা দেবেন ✔']});
+let fPhoto='';const fPhShow=()=>{$('fphv').innerHTML=fPhoto?`<img src="${esc(fPhoto)}" alt="">`:IDSIL;$('fphr').hidden=!fPhoto};
+$('fphf').onchange=e=>idPhotoFile(e.target.files[0],u=>{fPhoto=u;fPhShow();e.target.value=''});$('fphr').onclick=()=>{fPhoto='';fPhShow()};setTimeout(fPhShow,0);
 $('fsave').onclick=async()=>{const n=$('fn').value.trim(),a=+$('fa').value,jm=($('fjm').value&&$('fjm').value>=START)?$('fjm').value:tm0,pay=+$('fpa').value||0;
  if(!n||!a)return alert('Naam ar masik chada dite hobe');
  if(pay&&(pay<a||pay%a))return alert('Amount must be a multiple of the monthly contribution ('+tk(a)+').');
  const by=$('fby').value.trim();if(!by)return alert('Please select who collected the money');const code=await claimCode(c=>'M-'+c);if(!code)return alert('Could not generate an ID. Please try again.');const id='M-'+code;
- await w('members',id,{name:n,phone:$('fp').value.trim(),amount:a,since:jm,code,adm:ADM,adm2:1,admDate:today,admBy:by});
+ const xi={fname:$('ffn').value.trim(),mname:$('fmn').value.trim(),addr:$('fad').value.trim(),country:$('fco').value.trim(),blood:$('fbl').value,photo:fPhoto};
+ await w('members',id,{name:n,phone:$('fp').value.trim(),amount:a,since:jm,code,adm:ADM,adm2:1,admDate:today,admBy:by,...xi});
  await w('donations','ADM-'+code,{name:n,phone:$('fp').value.trim(),amt:ADM,date:today,method:'Cash',note:'Admission fee',kind:'adm',mid:id,by});
  if(pay)for(const x of plan({id:'__new',amount:a,since:jm,adm:ADM,adm2:1},today.slice(0,7),pay))await w('payments',rid('P',code,today),{mid:id,month:x.k,amt:x.a,date:today,method:'Cash',by});
- lastWelcome={id,name:n,phone:$('fp').value.trim(),amount:a,since:jm,code,pay,by,adm:ADM,adm2:1,admDate:today,admBy:by};rememberBy(by);$('fn').value=$('fp').value=$('fpa').value='';$('fjm').value=tm0;$('fa').value=FEE;fpvRender();showId(n,code);showInv('welcome',id);alert(n+' jog hoyeche ✔')};
+ lastWelcome={id,name:n,phone:$('fp').value.trim(),amount:a,since:jm,code,pay,by,adm:ADM,adm2:1,admDate:today,admBy:by};rememberBy(by);$('fn').value=$('fp').value=$('fpa').value='';$('ffn').value=$('fmn').value=$('fad').value=$('fco').value='';$('fbl').value='';fPhoto='';fPhShow();$('fjm').value=tm0;$('fa').value=FEE;fpvRender();showId(n,code);showInv('welcome',id);alert(n+' jog hoyeche ✔')};
 function fpvRender(){fpvRender2();localize()}
 function fpvRender2(){const a=+$('fa').value,pay=+$('fpa').value||0,el=$('fpv');
  const adm='<span class="tag p"><span>Admission fee</span> '+tk(ADM)+'</span>';
@@ -1132,7 +1137,8 @@ $('pclr').onclick=()=>{pPrev='';pick(null);$('pid').value='';$('pidm').textConte
 
 $('adde').onclick=async()=>{const d=$('ed').value.trim(),a=+$('ea').value;if(!d||!a)return alert('Biboron ar poriman dite hobe');const date=$('edt').value||today,id=rid('E',date);
  if(!(await w('expenses',id,{desc:d,amt:a,date})))return;lastExpense={id,desc:d,amt:a,date};$('ed').value=$('ea').value='';showInv('voucher',id);alert('Expense recorded ✔')};
-$('mb').onclick=e=>{const t=e.target;if(t.dataset.inv)return showInv('member',t.dataset.inv);if(t.dataset.edit)return openEdit(t.dataset.edit);
+function payFor(id){const m=M.find(x=>x.id===id);document.querySelector('.nv[data-v=entry]').click();document.querySelector('.et[data-f=fc]').click();pick(m)}
+$('mb').onclick=e=>{const t=e.target;const pr=t.closest('[data-prof]');if(pr&&!t.closest('button'))return showProf(pr.dataset.prof);if(t.dataset.inv)return showInv('member',t.dataset.inv);if(t.dataset.edit)return openEdit(t.dataset.edit);
  if(t.dataset.pay){const m=M.find(x=>x.id===t.dataset.pay);document.querySelector('.nv[data-v=entry]').click();document.querySelector('.et[data-f=fc]').click();pick(m)}
  if(t.dataset.del&&confirm('Ei member muchte chan? (Ager joma-r record thakbe)'))wd('members',t.dataset.del)};
 $('eb').onclick=e=>{const t=e.target;if(t.dataset.vou){const x=E.find(y=>y.id===t.dataset.vou);if(x){lastExpense={id:x.id,desc:x.desc,amt:+x.amt||0,date:x.date||today};showInv('voucher',x.id)}return}if(t.dataset.dele&&confirm('Muchbo?'))wd('expenses',t.dataset.dele)};
@@ -1185,7 +1191,7 @@ function renderMe(){if(role!=='member')return;const el=$('sme');
   ${cpNote()}
   <div class="stats"><div class="card sc"><div class="top"><span class="ib">${ic('mem')}</span></div><div class="lb">Total paid</div><div class="big">${cu(tp)}</div></div><div class="card sc"><div class="top"><span class="ib">${ic('exp')}</span></div><div class="lb">Total due</div><div class="big">${cu(d.tot)}</div></div><div class="card sc" style="grid-column:1/-1"><div class="lb">This month</div><div class="big">${cu(d.p)} <small style="font-size:14px;color:var(--mu)">/ ${tk(n)}</small></div><div class="bar" style="margin:10px 0 0"><div style="width:${n?Math.min(100,Math.round(d.p*100/n)):100}%"></div></div></div></div>
   <section class="mpq" aria-label="Menu">${[['pay','cash','Chada'],['don','heart','Donations'],['id','mem','ID Card'],['camp','bell','Campaigns'],['sum','exp','Summary']].map(([g,i,l])=>`<button class="mpqb" data-mpgo="${g}"><span class="ib">${ic(i)}</span><b>${l}</b></button>`).join('')}</section>
-  <article class="card"><h2>My information</h2><dl class="mpdl"><div><dt>Member ID</dt><dd>${esc(m.code||'—')}</dd></div><div><dt>Phone</dt><dd>${esc(m.phone||'—')}</dd></div><div><dt>Joined</dt><dd>${m.since?mlong(m.since):'—'}</dd></div><div><dt>Monthly contribution</dt><dd>${tk(n)}</dd></div><div><dt>Admission fee</dt><dd>${m.adm?tk(+m.adm):'—'}</dd></div><div><dt>Status</dt><dd>${m.stop?'Stopped':'Active'}</dd></div></dl></article>`}
+  <article class="card"><div class="d-flex align-items-center justify-content-between gap-2 flex-wrap"><h2 style="margin:0">My information</h2><button class="btn g" data-mpgo="id" style="min-height:36px">Edit info</button></div><dl class="mpdl"><div><dt>Member ID</dt><dd>${esc(m.code||'—')}</dd></div><div><dt>Father's name</dt><dd>${esc(m.fname||'—')}</dd></div><div><dt>Mother's name</dt><dd>${esc(m.mname||'—')}</dd></div><div><dt>Phone</dt><dd>${esc(m.phone||'—')}</dd></div><div><dt>Address</dt><dd>${esc(m.addr||'—')}</dd></div><div><dt>Country (now living in)</dt><dd>${esc(m.country||'—')}</dd></div><div><dt>Blood group</dt><dd>${esc(m.blood||'—')}</dd></div><div><dt>Joined</dt><dd>${m.since?mlong(m.since):'—'}</dd></div><div><dt>Monthly contribution</dt><dd>${tk(n)}</dd></div><div><dt>Admission fee</dt><dd>${m.adm?tk(+m.adm):'—'}</dd></div><div><dt>Status</dt><dd>${m.stop?'Stopped':'Active'}</dd></div></dl></article>`}
  else if(mpTab==='pay'){
   pg=`<article class="card mpdue ${ok?'okc':'dc'}"><div class="d-flex align-items-center gap-3"><span class="ib">${ic(ok?'cash':'warn')}</span><div><h2 style="margin:0">${ok?'All paid':'Total due'}</h2><p class="sub" style="margin:2px 0 0">${ok?'Thank you for your contribution':`<span>${nDue}</span> <span>${nDue===1?'month due':'months due'}</span>`}</p></div><b class="big ms-auto">${ok?'':cu(d.tot)}</b></div><div class="bar" style="margin:14px 0 0"><div style="width:${pct}%"></div></div></article>
   ${tl.length?`<article class="card">${ttl('Monthly status')}<div class="mtl">${tl.slice().reverse().map(([k,p,f])=>`<div class="mt2 ${f}"><b>${mlong(k)}</b><span>${lab[f]}</span> <span>· ${tk(p)}</span></div>`).join('')}</div></article>`:''}
@@ -1204,9 +1210,898 @@ function renderMe(){if(role!=='member')return;const el=$('sme');
    +`<article class="card mpab"><img src="${LOGO_SRC()}" alt="" width="64" height="64"><h2>নির্ভরতা ফাউন্ডেশন</h2><p class="sub">সখিপুর, টাঙ্গাইল</p>${SUM&&SUM.members?`<p class="sub"><b>${SUM.members}</b> <span>members</span></p>`:''}<p class="mpsl">“মানুষের পাশে, মানবতার সাথে—সেবাই আমাদের অঙ্গীকার।”</p></article>`}
  el.innerHTML=`<div class="mp" data-t="${mpTab}"><div class="mp-pg${mpAnim?' mp-in':''}">${pg}</div></div>`;
  el.querySelectorAll('.mp-pg>*').forEach((x,i)=>x.style.setProperty('--i',i));mpAnim=0;if(mpTab==='id'){idAfter(el);idBind(el,'im',()=>MYM)}localize()}
+/* QR generator: Kazuhiko Arase, MIT license (http://www.d-project.com/) */
+const QRLIB=(()=>{const M={},D={};const rq=n=>{n=n.replace('./','');if(!M[n]){const m={exports:{}};M[n]=m;D[n](m,m.exports,rq)}return M[n].exports};D['QRMode']=function(module,exports,require){module.exports = {
+    MODE_NUMBER :       1 << 0,
+    MODE_ALPHA_NUM :    1 << 1,
+    MODE_8BIT_BYTE :    1 << 2,
+    MODE_KANJI :        1 << 3
+};
+};
+D['QRErrorCorrectLevel']=function(module,exports,require){module.exports = {
+	L : 1,
+	M : 0,
+	Q : 3,
+	H : 2
+};
+};
+D['QRMath']=function(module,exports,require){var QRMath = {
+	glog : function(n) {
+		if (n < 1) {
+			throw new Error("glog(" + n + ")");
+		}
+		return QRMath.LOG_TABLE[n];
+	},
+	gexp : function(n) {
+		while (n < 0) {
+			n += 255;
+		}
+		while (n >= 256) {
+			n -= 255;
+		}
+		return QRMath.EXP_TABLE[n];
+	},
+	EXP_TABLE : new Array(256),
+	LOG_TABLE : new Array(256)
+};
+for (var i = 0; i < 8; i++) {
+	QRMath.EXP_TABLE[i] = 1 << i;
+}
+for (var i = 8; i < 256; i++) {
+	QRMath.EXP_TABLE[i] = QRMath.EXP_TABLE[i - 4]
+		^ QRMath.EXP_TABLE[i - 5]
+		^ QRMath.EXP_TABLE[i - 6]
+		^ QRMath.EXP_TABLE[i - 8];
+}
+for (var i = 0; i < 255; i++) {
+	QRMath.LOG_TABLE[QRMath.EXP_TABLE[i] ] = i;
+}
+module.exports = QRMath;
+};
+D['QRMaskPattern']=function(module,exports,require){module.exports = {
+	PATTERN000 : 0,
+	PATTERN001 : 1,
+	PATTERN010 : 2,
+	PATTERN011 : 3,
+	PATTERN100 : 4,
+	PATTERN101 : 5,
+	PATTERN110 : 6,
+	PATTERN111 : 7
+};
+};
+D['QRPolynomial']=function(module,exports,require){var QRMath = require('./QRMath');
+function QRPolynomial(num, shift) {
+	if (num.length === undefined) {
+		throw new Error(num.length + "/" + shift);
+	}
+	var offset = 0;
+	while (offset < num.length && num[offset] === 0) {
+		offset++;
+	}
+	this.num = new Array(num.length - offset + shift);
+	for (var i = 0; i < num.length - offset; i++) {
+		this.num[i] = num[i + offset];
+	}
+}
+QRPolynomial.prototype = {
+	get : function(index) {
+		return this.num[index];
+	},
+	getLength : function() {
+		return this.num.length;
+	},
+	multiply : function(e) {
+		var num = new Array(this.getLength() + e.getLength() - 1);
+		for (var i = 0; i < this.getLength(); i++) {
+			for (var j = 0; j < e.getLength(); j++) {
+				num[i + j] ^= QRMath.gexp(QRMath.glog(this.get(i) ) + QRMath.glog(e.get(j) ) );
+			}
+		}
+		return new QRPolynomial(num, 0);
+	},
+	mod : function(e) {
+		if (this.getLength() - e.getLength() < 0) {
+			return this;
+		}
+		var ratio = QRMath.glog(this.get(0) ) - QRMath.glog(e.get(0) );
+		var num = new Array(this.getLength() );
+		for (var i = 0; i < this.getLength(); i++) {
+			num[i] = this.get(i);
+		}
+		for (var x = 0; x < e.getLength(); x++) {
+			num[x] ^= QRMath.gexp(QRMath.glog(e.get(x) ) + ratio);
+		}
+		return new QRPolynomial(num, 0).mod(e);
+	}
+};
+module.exports = QRPolynomial;
+};
+D['QRRSBlock']=function(module,exports,require){var QRErrorCorrectLevel = require('./QRErrorCorrectLevel');
+function QRRSBlock(totalCount, dataCount) {
+	this.totalCount = totalCount;
+	this.dataCount  = dataCount;
+}
+QRRSBlock.RS_BLOCK_TABLE = [
+	[1, 26, 19],
+	[1, 26, 16],
+	[1, 26, 13],
+	[1, 26, 9],
+	[1, 44, 34],
+	[1, 44, 28],
+	[1, 44, 22],
+	[1, 44, 16],
+	[1, 70, 55],
+	[1, 70, 44],
+	[2, 35, 17],
+	[2, 35, 13],
+	[1, 100, 80],
+	[2, 50, 32],
+	[2, 50, 24],
+	[4, 25, 9],
+	[1, 134, 108],
+	[2, 67, 43],
+	[2, 33, 15, 2, 34, 16],
+	[2, 33, 11, 2, 34, 12],
+	[2, 86, 68],
+	[4, 43, 27],
+	[4, 43, 19],
+	[4, 43, 15],
+	[2, 98, 78],
+	[4, 49, 31],
+	[2, 32, 14, 4, 33, 15],
+	[4, 39, 13, 1, 40, 14],
+	[2, 121, 97],
+	[2, 60, 38, 2, 61, 39],
+	[4, 40, 18, 2, 41, 19],
+	[4, 40, 14, 2, 41, 15],
+	[2, 146, 116],
+	[3, 58, 36, 2, 59, 37],
+	[4, 36, 16, 4, 37, 17],
+	[4, 36, 12, 4, 37, 13],
+	[2, 86, 68, 2, 87, 69],
+	[4, 69, 43, 1, 70, 44],
+	[6, 43, 19, 2, 44, 20],
+	[6, 43, 15, 2, 44, 16],
+	[4, 101, 81],
+	[1, 80, 50, 4, 81, 51],
+	[4, 50, 22, 4, 51, 23],
+	[3, 36, 12, 8, 37, 13],
+	[2, 116, 92, 2, 117, 93],
+	[6, 58, 36, 2, 59, 37],
+	[4, 46, 20, 6, 47, 21],
+	[7, 42, 14, 4, 43, 15],
+	[4, 133, 107],
+	[8, 59, 37, 1, 60, 38],
+	[8, 44, 20, 4, 45, 21],
+	[12, 33, 11, 4, 34, 12],
+	[3, 145, 115, 1, 146, 116],
+	[4, 64, 40, 5, 65, 41],
+	[11, 36, 16, 5, 37, 17],
+	[11, 36, 12, 5, 37, 13],
+	[5, 109, 87, 1, 110, 88],
+	[5, 65, 41, 5, 66, 42],
+	[5, 54, 24, 7, 55, 25],
+	[11, 36, 12],
+	[5, 122, 98, 1, 123, 99],
+	[7, 73, 45, 3, 74, 46],
+	[15, 43, 19, 2, 44, 20],
+	[3, 45, 15, 13, 46, 16],
+	[1, 135, 107, 5, 136, 108],
+	[10, 74, 46, 1, 75, 47],
+	[1, 50, 22, 15, 51, 23],
+	[2, 42, 14, 17, 43, 15],
+	[5, 150, 120, 1, 151, 121],
+	[9, 69, 43, 4, 70, 44],
+	[17, 50, 22, 1, 51, 23],
+	[2, 42, 14, 19, 43, 15],
+	[3, 141, 113, 4, 142, 114],
+	[3, 70, 44, 11, 71, 45],
+	[17, 47, 21, 4, 48, 22],
+	[9, 39, 13, 16, 40, 14],
+	[3, 135, 107, 5, 136, 108],
+	[3, 67, 41, 13, 68, 42],
+	[15, 54, 24, 5, 55, 25],
+	[15, 43, 15, 10, 44, 16],
+	[4, 144, 116, 4, 145, 117],
+	[17, 68, 42],
+	[17, 50, 22, 6, 51, 23],
+	[19, 46, 16, 6, 47, 17],
+	[2, 139, 111, 7, 140, 112],
+	[17, 74, 46],
+	[7, 54, 24, 16, 55, 25],
+	[34, 37, 13],
+	[4, 151, 121, 5, 152, 122],
+	[4, 75, 47, 14, 76, 48],
+	[11, 54, 24, 14, 55, 25],
+	[16, 45, 15, 14, 46, 16],
+	[6, 147, 117, 4, 148, 118],
+	[6, 73, 45, 14, 74, 46],
+	[11, 54, 24, 16, 55, 25],
+	[30, 46, 16, 2, 47, 17],
+	[8, 132, 106, 4, 133, 107],
+	[8, 75, 47, 13, 76, 48],
+	[7, 54, 24, 22, 55, 25],
+	[22, 45, 15, 13, 46, 16],
+	[10, 142, 114, 2, 143, 115],
+	[19, 74, 46, 4, 75, 47],
+	[28, 50, 22, 6, 51, 23],
+	[33, 46, 16, 4, 47, 17],
+	[8, 152, 122, 4, 153, 123],
+	[22, 73, 45, 3, 74, 46],
+	[8, 53, 23, 26, 54, 24],
+	[12, 45, 15, 28, 46, 16],
+	[3, 147, 117, 10, 148, 118],
+	[3, 73, 45, 23, 74, 46],
+	[4, 54, 24, 31, 55, 25],
+	[11, 45, 15, 31, 46, 16],
+	[7, 146, 116, 7, 147, 117],
+	[21, 73, 45, 7, 74, 46],
+	[1, 53, 23, 37, 54, 24],
+	[19, 45, 15, 26, 46, 16],
+	[5, 145, 115, 10, 146, 116],
+	[19, 75, 47, 10, 76, 48],
+	[15, 54, 24, 25, 55, 25],
+	[23, 45, 15, 25, 46, 16],
+	[13, 145, 115, 3, 146, 116],
+	[2, 74, 46, 29, 75, 47],
+	[42, 54, 24, 1, 55, 25],
+	[23, 45, 15, 28, 46, 16],
+	[17, 145, 115],
+	[10, 74, 46, 23, 75, 47],
+	[10, 54, 24, 35, 55, 25],
+	[19, 45, 15, 35, 46, 16],
+	[17, 145, 115, 1, 146, 116],
+	[14, 74, 46, 21, 75, 47],
+	[29, 54, 24, 19, 55, 25],
+	[11, 45, 15, 46, 46, 16],
+	[13, 145, 115, 6, 146, 116],
+	[14, 74, 46, 23, 75, 47],
+	[44, 54, 24, 7, 55, 25],
+	[59, 46, 16, 1, 47, 17],
+	[12, 151, 121, 7, 152, 122],
+	[12, 75, 47, 26, 76, 48],
+	[39, 54, 24, 14, 55, 25],
+	[22, 45, 15, 41, 46, 16],
+	[6, 151, 121, 14, 152, 122],
+	[6, 75, 47, 34, 76, 48],
+	[46, 54, 24, 10, 55, 25],
+	[2, 45, 15, 64, 46, 16],
+	[17, 152, 122, 4, 153, 123],
+	[29, 74, 46, 14, 75, 47],
+	[49, 54, 24, 10, 55, 25],
+	[24, 45, 15, 46, 46, 16],
+	[4, 152, 122, 18, 153, 123],
+	[13, 74, 46, 32, 75, 47],
+	[48, 54, 24, 14, 55, 25],
+	[42, 45, 15, 32, 46, 16],
+	[20, 147, 117, 4, 148, 118],
+	[40, 75, 47, 7, 76, 48],
+	[43, 54, 24, 22, 55, 25],
+	[10, 45, 15, 67, 46, 16],
+	[19, 148, 118, 6, 149, 119],
+	[18, 75, 47, 31, 76, 48],
+	[34, 54, 24, 34, 55, 25],
+	[20, 45, 15, 61, 46, 16]
+];
+QRRSBlock.getRSBlocks = function(typeNumber, errorCorrectLevel) {
+	var rsBlock = QRRSBlock.getRsBlockTable(typeNumber, errorCorrectLevel);
+	if (rsBlock === undefined) {
+		throw new Error("bad rs block @ typeNumber:" + typeNumber + "/errorCorrectLevel:" + errorCorrectLevel);
+	}
+	var length = rsBlock.length / 3;
+	var list = [];
+	for (var i = 0; i < length; i++) {
+		var count = rsBlock[i * 3 + 0];
+		var totalCount = rsBlock[i * 3 + 1];
+		var dataCount  = rsBlock[i * 3 + 2];
+		for (var j = 0; j < count; j++) {
+			list.push(new QRRSBlock(totalCount, dataCount) );	
+		}
+	}
+	return list;
+};
+QRRSBlock.getRsBlockTable = function(typeNumber, errorCorrectLevel) {
+	switch(errorCorrectLevel) {
+	case QRErrorCorrectLevel.L :
+		return QRRSBlock.RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 0];
+	case QRErrorCorrectLevel.M :
+		return QRRSBlock.RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 1];
+	case QRErrorCorrectLevel.Q :
+		return QRRSBlock.RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 2];
+	case QRErrorCorrectLevel.H :
+		return QRRSBlock.RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 3];
+	default :
+		return undefined;
+	}
+};
+module.exports = QRRSBlock;
+};
+D['QRBitBuffer']=function(module,exports,require){function QRBitBuffer() {
+	this.buffer = [];
+	this.length = 0;
+}
+QRBitBuffer.prototype = {
+	get : function(index) {
+		var bufIndex = Math.floor(index / 8);
+		return ( (this.buffer[bufIndex] >>> (7 - index % 8) ) & 1) == 1;
+	},
+	put : function(num, length) {
+		for (var i = 0; i < length; i++) {
+			this.putBit( ( (num >>> (length - i - 1) ) & 1) == 1);
+		}
+	},
+	getLengthInBits : function() {
+		return this.length;
+	},
+	putBit : function(bit) {
+		var bufIndex = Math.floor(this.length / 8);
+		if (this.buffer.length <= bufIndex) {
+			this.buffer.push(0);
+		}
+		if (bit) {
+			this.buffer[bufIndex] |= (0x80 >>> (this.length % 8) );
+		}
+		this.length++;
+	}
+};
+module.exports = QRBitBuffer;
+};
+D['QR8bitByte']=function(module,exports,require){var QRMode = require('./QRMode');
+function QR8bitByte(data) {
+	this.mode = QRMode.MODE_8BIT_BYTE;
+	this.data = data;
+}
+QR8bitByte.prototype = {
+	getLength : function() {
+		return this.data.length;
+	},
+	write : function(buffer) {
+		for (var i = 0; i < this.data.length; i++) {
+			buffer.put(this.data.charCodeAt(i), 8);
+		}
+	}
+};
+module.exports = QR8bitByte;
+};
+D['QRUtil']=function(module,exports,require){var QRMode = require('./QRMode');
+var QRPolynomial = require('./QRPolynomial');
+var QRMath = require('./QRMath');
+var QRMaskPattern = require('./QRMaskPattern');
+var QRUtil = {
+    PATTERN_POSITION_TABLE : [
+        [],
+        [6, 18],
+        [6, 22],
+        [6, 26],
+        [6, 30],
+        [6, 34],
+        [6, 22, 38],
+        [6, 24, 42],
+        [6, 26, 46],
+        [6, 28, 50],
+        [6, 30, 54],        
+        [6, 32, 58],
+        [6, 34, 62],
+        [6, 26, 46, 66],
+        [6, 26, 48, 70],
+        [6, 26, 50, 74],
+        [6, 30, 54, 78],
+        [6, 30, 56, 82],
+        [6, 30, 58, 86],
+        [6, 34, 62, 90],
+        [6, 28, 50, 72, 94],
+        [6, 26, 50, 74, 98],
+        [6, 30, 54, 78, 102],
+        [6, 28, 54, 80, 106],
+        [6, 32, 58, 84, 110],
+        [6, 30, 58, 86, 114],
+        [6, 34, 62, 90, 118],
+        [6, 26, 50, 74, 98, 122],
+        [6, 30, 54, 78, 102, 126],
+        [6, 26, 52, 78, 104, 130],
+        [6, 30, 56, 82, 108, 134],
+        [6, 34, 60, 86, 112, 138],
+        [6, 30, 58, 86, 114, 142],
+        [6, 34, 62, 90, 118, 146],
+        [6, 30, 54, 78, 102, 126, 150],
+        [6, 24, 50, 76, 102, 128, 154],
+        [6, 28, 54, 80, 106, 132, 158],
+        [6, 32, 58, 84, 110, 136, 162],
+        [6, 26, 54, 82, 110, 138, 166],
+        [6, 30, 58, 86, 114, 142, 170]
+    ],
+    G15 : (1 << 10) | (1 << 8) | (1 << 5) | (1 << 4) | (1 << 2) | (1 << 1) | (1 << 0),
+    G18 : (1 << 12) | (1 << 11) | (1 << 10) | (1 << 9) | (1 << 8) | (1 << 5) | (1 << 2) | (1 << 0),
+    G15_MASK : (1 << 14) | (1 << 12) | (1 << 10)    | (1 << 4) | (1 << 1),
+    getBCHTypeInfo : function(data) {
+        var d = data << 10;
+        while (QRUtil.getBCHDigit(d) - QRUtil.getBCHDigit(QRUtil.G15) >= 0) {
+            d ^= (QRUtil.G15 << (QRUtil.getBCHDigit(d) - QRUtil.getBCHDigit(QRUtil.G15) ) );    
+        }
+        return ( (data << 10) | d) ^ QRUtil.G15_MASK;
+    },
+    getBCHTypeNumber : function(data) {
+        var d = data << 12;
+        while (QRUtil.getBCHDigit(d) - QRUtil.getBCHDigit(QRUtil.G18) >= 0) {
+            d ^= (QRUtil.G18 << (QRUtil.getBCHDigit(d) - QRUtil.getBCHDigit(QRUtil.G18) ) );    
+        }
+        return (data << 12) | d;
+    },
+    getBCHDigit : function(data) {
+        var digit = 0;
+        while (data !== 0) {
+            digit++;
+            data >>>= 1;
+        }
+        return digit;
+    },
+    getPatternPosition : function(typeNumber) {
+        return QRUtil.PATTERN_POSITION_TABLE[typeNumber - 1];
+    },
+    getMask : function(maskPattern, i, j) {
+        switch (maskPattern) {
+        case QRMaskPattern.PATTERN000 : return (i + j) % 2 === 0;
+        case QRMaskPattern.PATTERN001 : return i % 2 === 0;
+        case QRMaskPattern.PATTERN010 : return j % 3 === 0;
+        case QRMaskPattern.PATTERN011 : return (i + j) % 3 === 0;
+        case QRMaskPattern.PATTERN100 : return (Math.floor(i / 2) + Math.floor(j / 3) ) % 2 === 0;
+        case QRMaskPattern.PATTERN101 : return (i * j) % 2 + (i * j) % 3 === 0;
+        case QRMaskPattern.PATTERN110 : return ( (i * j) % 2 + (i * j) % 3) % 2 === 0;
+        case QRMaskPattern.PATTERN111 : return ( (i * j) % 3 + (i + j) % 2) % 2 === 0;
+        default :
+            throw new Error("bad maskPattern:" + maskPattern);
+        }
+    },
+    getErrorCorrectPolynomial : function(errorCorrectLength) {
+        var a = new QRPolynomial([1], 0);
+        for (var i = 0; i < errorCorrectLength; i++) {
+            a = a.multiply(new QRPolynomial([1, QRMath.gexp(i)], 0) );
+        }
+        return a;
+    },
+    getLengthInBits : function(mode, type) {
+        if (1 <= type && type < 10) {
+            switch(mode) {
+            case QRMode.MODE_NUMBER     : return 10;
+            case QRMode.MODE_ALPHA_NUM  : return 9;
+            case QRMode.MODE_8BIT_BYTE  : return 8;
+            case QRMode.MODE_KANJI      : return 8;
+            default :
+                throw new Error("mode:" + mode);
+            }
+        } else if (type < 27) {
+            switch(mode) {
+            case QRMode.MODE_NUMBER     : return 12;
+            case QRMode.MODE_ALPHA_NUM  : return 11;
+            case QRMode.MODE_8BIT_BYTE  : return 16;
+            case QRMode.MODE_KANJI      : return 10;
+            default :
+                throw new Error("mode:" + mode);
+            }
+        } else if (type < 41) {
+            switch(mode) {
+            case QRMode.MODE_NUMBER     : return 14;
+            case QRMode.MODE_ALPHA_NUM  : return 13;
+            case QRMode.MODE_8BIT_BYTE  : return 16;
+            case QRMode.MODE_KANJI      : return 12;
+            default :
+                throw new Error("mode:" + mode);
+            }
+        } else {
+            throw new Error("type:" + type);
+        }
+    },
+    getLostPoint : function(qrCode) {
+        var moduleCount = qrCode.getModuleCount();
+        var lostPoint = 0;
+        var row = 0; 
+        var col = 0;
+        for (row = 0; row < moduleCount; row++) {
+            for (col = 0; col < moduleCount; col++) {
+                var sameCount = 0;
+                var dark = qrCode.isDark(row, col);
+                for (var r = -1; r <= 1; r++) {
+                    if (row + r < 0 || moduleCount <= row + r) {
+                        continue;
+                    }
+                    for (var c = -1; c <= 1; c++) {
+                        if (col + c < 0 || moduleCount <= col + c) {
+                            continue;
+                        }
+                        if (r === 0 && c === 0) {
+                            continue;
+                        }
+                        if (dark === qrCode.isDark(row + r, col + c) ) {
+                            sameCount++;
+                        }
+                    }
+                }
+                if (sameCount > 5) {
+                    lostPoint += (3 + sameCount - 5);
+                }
+            }
+        }
+        for (row = 0; row < moduleCount - 1; row++) {
+            for (col = 0; col < moduleCount - 1; col++) {
+                var count = 0;
+                if (qrCode.isDark(row,     col    ) ) count++;
+                if (qrCode.isDark(row + 1, col    ) ) count++;
+                if (qrCode.isDark(row,     col + 1) ) count++;
+                if (qrCode.isDark(row + 1, col + 1) ) count++;
+                if (count === 0 || count === 4) {
+                    lostPoint += 3;
+                }
+            }
+        }
+        for (row = 0; row < moduleCount; row++) {
+            for (col = 0; col < moduleCount - 6; col++) {
+                if (qrCode.isDark(row, col) && 
+                        !qrCode.isDark(row, col + 1) && 
+                         qrCode.isDark(row, col + 2) && 
+                         qrCode.isDark(row, col + 3) && 
+                         qrCode.isDark(row, col + 4) && 
+                        !qrCode.isDark(row, col + 5) && 
+                         qrCode.isDark(row, col + 6) ) {
+                    lostPoint += 40;
+                }
+            }
+        }
+        for (col = 0; col < moduleCount; col++) {
+            for (row = 0; row < moduleCount - 6; row++) {
+                if (qrCode.isDark(row, col) &&
+                        !qrCode.isDark(row + 1, col) &&
+                         qrCode.isDark(row + 2, col) &&
+                         qrCode.isDark(row + 3, col) &&
+                         qrCode.isDark(row + 4, col) &&
+                        !qrCode.isDark(row + 5, col) &&
+                         qrCode.isDark(row + 6, col) ) {
+                    lostPoint += 40;
+                }
+            }
+        }
+        var darkCount = 0;
+        for (col = 0; col < moduleCount; col++) {
+            for (row = 0; row < moduleCount; row++) {
+                if (qrCode.isDark(row, col) ) {
+                    darkCount++;
+                }
+            }
+        }
+        var ratio = Math.abs(100 * darkCount / moduleCount / moduleCount - 50) / 5;
+        lostPoint += ratio * 10;
+        return lostPoint;       
+    }
+};
+module.exports = QRUtil;
+};
+D['index']=function(module,exports,require){
+var QR8bitByte = require('./QR8bitByte');
+var QRUtil = require('./QRUtil');
+var QRPolynomial = require('./QRPolynomial');
+var QRRSBlock = require('./QRRSBlock');
+var QRBitBuffer = require('./QRBitBuffer');
+function QRCode(typeNumber, errorCorrectLevel) {
+	this.typeNumber = typeNumber;
+	this.errorCorrectLevel = errorCorrectLevel;
+	this.modules = null;
+	this.moduleCount = 0;
+	this.dataCache = null;
+	this.dataList = [];
+}
+QRCode.prototype = {
+	addData : function(data) {
+		var newData = new QR8bitByte(data);
+		this.dataList.push(newData);
+		this.dataCache = null;
+	},
+	isDark : function(row, col) {
+		if (row < 0 || this.moduleCount <= row || col < 0 || this.moduleCount <= col) {
+			throw new Error(row + "," + col);
+		}
+		return this.modules[row][col];
+	},
+	getModuleCount : function() {
+		return this.moduleCount;
+	},
+	make : function() {
+		if (this.typeNumber < 1 ){
+			var typeNumber = 1;
+			for (typeNumber = 1; typeNumber < 40; typeNumber++) {
+				var rsBlocks = QRRSBlock.getRSBlocks(typeNumber, this.errorCorrectLevel);
+				var buffer = new QRBitBuffer();
+				var totalDataCount = 0;
+				for (var i = 0; i < rsBlocks.length; i++) {
+					totalDataCount += rsBlocks[i].dataCount;
+				}
+				for (var x = 0; x < this.dataList.length; x++) {
+					var data = this.dataList[x];
+					buffer.put(data.mode, 4);
+					buffer.put(data.getLength(), QRUtil.getLengthInBits(data.mode, typeNumber) );
+					data.write(buffer);
+				}
+				if (buffer.getLengthInBits() <= totalDataCount * 8)
+					break;
+			}
+			this.typeNumber = typeNumber;
+		}
+		this.makeImpl(false, this.getBestMaskPattern() );
+	},
+	makeImpl : function(test, maskPattern) {
+		this.moduleCount = this.typeNumber * 4 + 17;
+		this.modules = new Array(this.moduleCount);
+		for (var row = 0; row < this.moduleCount; row++) {
+			this.modules[row] = new Array(this.moduleCount);
+			for (var col = 0; col < this.moduleCount; col++) {
+				this.modules[row][col] = null;//(col + row) % 3;
+			}
+		}
+		this.setupPositionProbePattern(0, 0);
+		this.setupPositionProbePattern(this.moduleCount - 7, 0);
+		this.setupPositionProbePattern(0, this.moduleCount - 7);
+		this.setupPositionAdjustPattern();
+		this.setupTimingPattern();
+		this.setupTypeInfo(test, maskPattern);
+		if (this.typeNumber >= 7) {
+			this.setupTypeNumber(test);
+		}
+		if (this.dataCache === null) {
+			this.dataCache = QRCode.createData(this.typeNumber, this.errorCorrectLevel, this.dataList);
+		}
+		this.mapData(this.dataCache, maskPattern);
+	},
+	setupPositionProbePattern : function(row, col)  {
+		for (var r = -1; r <= 7; r++) {
+			if (row + r <= -1 || this.moduleCount <= row + r) continue;
+			for (var c = -1; c <= 7; c++) {
+				if (col + c <= -1 || this.moduleCount <= col + c) continue;
+				if ( (0 <= r && r <= 6 && (c === 0 || c === 6) ) || 
+                     (0 <= c && c <= 6 && (r === 0 || r === 6) ) || 
+                     (2 <= r && r <= 4 && 2 <= c && c <= 4) ) {
+					this.modules[row + r][col + c] = true;
+				} else {
+					this.modules[row + r][col + c] = false;
+				}
+			}		
+		}		
+	},
+	getBestMaskPattern : function() {
+		var minLostPoint = 0;
+		var pattern = 0;
+		for (var i = 0; i < 8; i++) {
+			this.makeImpl(true, i);
+			var lostPoint = QRUtil.getLostPoint(this);
+			if (i === 0 || minLostPoint >  lostPoint) {
+				minLostPoint = lostPoint;
+				pattern = i;
+			}
+		}
+		return pattern;
+	},
+	createMovieClip : function(target_mc, instance_name, depth) {
+		var qr_mc = target_mc.createEmptyMovieClip(instance_name, depth);
+		var cs = 1;
+		this.make();
+		for (var row = 0; row < this.modules.length; row++) {
+			var y = row * cs;
+			for (var col = 0; col < this.modules[row].length; col++) {
+				var x = col * cs;
+				var dark = this.modules[row][col];
+				if (dark) {
+					qr_mc.beginFill(0, 100);
+					qr_mc.moveTo(x, y);
+					qr_mc.lineTo(x + cs, y);
+					qr_mc.lineTo(x + cs, y + cs);
+					qr_mc.lineTo(x, y + cs);
+					qr_mc.endFill();
+				}
+			}
+		}
+		return qr_mc;
+	},
+	setupTimingPattern : function() {
+		for (var r = 8; r < this.moduleCount - 8; r++) {
+			if (this.modules[r][6] !== null) {
+				continue;
+			}
+			this.modules[r][6] = (r % 2 === 0);
+		}
+		for (var c = 8; c < this.moduleCount - 8; c++) {
+			if (this.modules[6][c] !== null) {
+				continue;
+			}
+			this.modules[6][c] = (c % 2 === 0);
+		}
+	},
+	setupPositionAdjustPattern : function() {
+		var pos = QRUtil.getPatternPosition(this.typeNumber);
+		for (var i = 0; i < pos.length; i++) {
+			for (var j = 0; j < pos.length; j++) {
+				var row = pos[i];
+				var col = pos[j];
+				if (this.modules[row][col] !== null) {
+					continue;
+				}
+				for (var r = -2; r <= 2; r++) {
+					for (var c = -2; c <= 2; c++) {
+						if (Math.abs(r) === 2 || 
+                            Math.abs(c) === 2 ||
+                            (r === 0 && c === 0) ) {
+							this.modules[row + r][col + c] = true;
+						} else {
+							this.modules[row + r][col + c] = false;
+						}
+					}
+				}
+			}
+		}
+	},
+	setupTypeNumber : function(test) {
+		var bits = QRUtil.getBCHTypeNumber(this.typeNumber);
+        var mod;
+		for (var i = 0; i < 18; i++) {
+			mod = (!test && ( (bits >> i) & 1) === 1);
+			this.modules[Math.floor(i / 3)][i % 3 + this.moduleCount - 8 - 3] = mod;
+		}
+		for (var x = 0; x < 18; x++) {
+			mod = (!test && ( (bits >> x) & 1) === 1);
+			this.modules[x % 3 + this.moduleCount - 8 - 3][Math.floor(x / 3)] = mod;
+		}
+	},
+	setupTypeInfo : function(test, maskPattern) {
+		var data = (this.errorCorrectLevel << 3) | maskPattern;
+		var bits = QRUtil.getBCHTypeInfo(data);
+        var mod;
+		for (var v = 0; v < 15; v++) {
+			mod = (!test && ( (bits >> v) & 1) === 1);
+			if (v < 6) {
+				this.modules[v][8] = mod;
+			} else if (v < 8) {
+				this.modules[v + 1][8] = mod;
+			} else {
+				this.modules[this.moduleCount - 15 + v][8] = mod;
+			}
+		}
+		for (var h = 0; h < 15; h++) {
+			mod = (!test && ( (bits >> h) & 1) === 1);
+			if (h < 8) {
+				this.modules[8][this.moduleCount - h - 1] = mod;
+			} else if (h < 9) {
+				this.modules[8][15 - h - 1 + 1] = mod;
+			} else {
+				this.modules[8][15 - h - 1] = mod;
+			}
+		}
+		this.modules[this.moduleCount - 8][8] = (!test);
+	},
+	mapData : function(data, maskPattern) {
+		var inc = -1;
+		var row = this.moduleCount - 1;
+		var bitIndex = 7;
+		var byteIndex = 0;
+		for (var col = this.moduleCount - 1; col > 0; col -= 2) {
+			if (col === 6) col--;
+			while (true) {
+				for (var c = 0; c < 2; c++) {
+					if (this.modules[row][col - c] === null) {
+						var dark = false;
+						if (byteIndex < data.length) {
+							dark = ( ( (data[byteIndex] >>> bitIndex) & 1) === 1);
+						}
+						var mask = QRUtil.getMask(maskPattern, row, col - c);
+						if (mask) {
+							dark = !dark;
+						}
+						this.modules[row][col - c] = dark;
+						bitIndex--;
+						if (bitIndex === -1) {
+							byteIndex++;
+							bitIndex = 7;
+						}
+					}
+				}
+				row += inc;
+				if (row < 0 || this.moduleCount <= row) {
+					row -= inc;
+					inc = -inc;
+					break;
+				}
+			}
+		}
+	}
+};
+QRCode.PAD0 = 0xEC;
+QRCode.PAD1 = 0x11;
+QRCode.createData = function(typeNumber, errorCorrectLevel, dataList) {
+	var rsBlocks = QRRSBlock.getRSBlocks(typeNumber, errorCorrectLevel);
+	var buffer = new QRBitBuffer();
+	for (var i = 0; i < dataList.length; i++) {
+		var data = dataList[i];
+		buffer.put(data.mode, 4);
+		buffer.put(data.getLength(), QRUtil.getLengthInBits(data.mode, typeNumber) );
+		data.write(buffer);
+	}
+	var totalDataCount = 0;
+	for (var x = 0; x < rsBlocks.length; x++) {
+		totalDataCount += rsBlocks[x].dataCount;
+	}
+	if (buffer.getLengthInBits() > totalDataCount * 8) {
+		throw new Error("code length overflow. (" + 
+            buffer.getLengthInBits() + 
+            ">" +  
+            totalDataCount * 8 + 
+            ")");
+	}
+	if (buffer.getLengthInBits() + 4 <= totalDataCount * 8) {
+		buffer.put(0, 4);
+	}
+	while (buffer.getLengthInBits() % 8 !== 0) {
+		buffer.putBit(false);
+	}
+	while (true) {
+		if (buffer.getLengthInBits() >= totalDataCount * 8) {
+			break;
+		}
+		buffer.put(QRCode.PAD0, 8);
+		if (buffer.getLengthInBits() >= totalDataCount * 8) {
+			break;
+		}
+		buffer.put(QRCode.PAD1, 8);
+	}
+	return QRCode.createBytes(buffer, rsBlocks);
+};
+QRCode.createBytes = function(buffer, rsBlocks) {
+	var offset = 0;
+	var maxDcCount = 0;
+	var maxEcCount = 0;
+	var dcdata = new Array(rsBlocks.length);
+	var ecdata = new Array(rsBlocks.length);
+	for (var r = 0; r < rsBlocks.length; r++) {
+		var dcCount = rsBlocks[r].dataCount;
+		var ecCount = rsBlocks[r].totalCount - dcCount;
+		maxDcCount = Math.max(maxDcCount, dcCount);
+		maxEcCount = Math.max(maxEcCount, ecCount);
+		dcdata[r] = new Array(dcCount);
+		for (var i = 0; i < dcdata[r].length; i++) {
+			dcdata[r][i] = 0xff & buffer.buffer[i + offset];
+		}
+		offset += dcCount;
+		var rsPoly = QRUtil.getErrorCorrectPolynomial(ecCount);
+		var rawPoly = new QRPolynomial(dcdata[r], rsPoly.getLength() - 1);
+		var modPoly = rawPoly.mod(rsPoly);
+		ecdata[r] = new Array(rsPoly.getLength() - 1);
+		for (var x = 0; x < ecdata[r].length; x++) {
+            var modIndex = x + modPoly.getLength() - ecdata[r].length;
+			ecdata[r][x] = (modIndex >= 0)? modPoly.get(modIndex) : 0;
+		}
+	}
+	var totalCodeCount = 0;
+	for (var y = 0; y < rsBlocks.length; y++) {
+		totalCodeCount += rsBlocks[y].totalCount;
+	}
+	var data = new Array(totalCodeCount);
+	var index = 0;
+	for (var z = 0; z < maxDcCount; z++) {
+		for (var s = 0; s < rsBlocks.length; s++) {
+			if (z < dcdata[s].length) {
+				data[index++] = dcdata[s][z];
+			}
+		}
+	}
+	for (var xx = 0; xx < maxEcCount; xx++) {
+		for (var t = 0; t < rsBlocks.length; t++) {
+			if (xx < ecdata[t].length) {
+				data[index++] = ecdata[t][xx];
+			}
+		}
+	}
+	return data;
+};
+module.exports = QRCode;
+};
+return rq('index')})();
 /* ---- member ID card ---- */
 const FC={addr:'সখিপুর, টাঙ্গাইল',mail:'nirbhorotafoundation0@gmail.com',slogan:'মানুষের পাশে, মানবতার সাথে',pledge:'সেবাই আমাদের অঙ্গীকার'},BLD=['A+','A-','B+','B-','O+','O-','AB+','AB-'];
-let idDraft=null,idMid=null,IDQR='https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js';
+let idDraft=null,idMid=null;const QRLIB_L=0;
 const idBn=s=>String(s).replace(/\d/g,d=>'০১২৩৪৫৬৭৮৯'[d]);
 const IDMO=['জানুয়ারি','ফেব্রুয়ারি','মার্চ','এপ্রিল','মে','জুন','জুলাই','আগস্ট','সেপ্টেম্বর','অক্টোবর','নভেম্বর','ডিসেম্বর'];
 const idDate=m=>{const k=m.admDate||((m.since||'')?m.since+'-01':'');const p=String(k).split('-');if(p.length<3)return'—';return (+p[2])+' '+IDMO[+p[1]-1]+' '+p[0]};
@@ -1214,46 +2109,51 @@ const idNo=m=>m.code?'NF-'+m.code:'—';
 const IDSIL='<svg viewBox="0 0 24 24" width="60%" fill="#8fb0d8"><circle cx="12" cy="8" r="4.2"/><path d="M3.5 21c0-4.7 3.8-7.5 8.5-7.5s8.5 2.8 8.5 7.5z"/></svg>';
 function idCardHtml(m){
  const ph=m.photo?`<img src="${esc(m.photo)}" alt="">`:IDSIL,lg=LOGO_SRC()||LOGO;
- const front=`<div class="idc idf1" translate="no"><div class="a f1" style="inset:0"></div>
+ const front=`<div class="nfc idf1" translate="no"><div class="a f1" style="inset:0"></div>
  <svg class="bg" viewBox="0 0 540 860" aria-hidden="true"><path d="M0 206 Q270 170 540 206 V222 Q270 186 0 222Z" fill="#1b9a2e"/><path d="M0 222 Q270 186 540 222 V300 H0Z" fill="#0b3b86"/><path d="M540 20 Q520 120 400 170 Q490 130 540 60Z" fill="#1b9a2e" opacity=".85"/><path d="M0 815 Q170 850 340 820 Q460 800 540 760 L540 860 L0 860Z" fill="#0b3b86"/><path d="M0 800 Q170 838 340 804 Q460 782 540 742 L540 760 Q460 800 340 820 Q170 850 0 815Z" fill="#1b9a2e"/></svg>
  <img class="a lg" src="${esc(lg)}" alt=""><i class="a vl"></i><div class="a t1">নির্ভরতা</div><div class="a t2">ফাউন্ডেশন</div><div class="a t3">${FC.slogan}</div>
  <div class="a ban">সদস্য পরিচয়পত্র</div>
  <div class="a ph">${ph}</div>
- <div class="a rows"><span class="k">নাম</span><span class="c">:</span><span class="v">${esc(m.name||'')}</span><span class="k">সদস্য আইডি</span><span class="c">:</span><span class="v id">${esc(idNo(m))}</span><span class="k">ফোন</span><span class="c">:</span><span class="v">${esc(m.phone||'—')}</span><span class="k">রক্তের গ্রুপ</span><span class="c">:</span><span class="v">${esc(m.blood||'—')}</span><span class="k">যোগদান</span><span class="c">:</span><span class="v" style="font-weight:600">${esc(idDate(m))}</span></div>
+ <div class="a rows"><span class="k">নাম</span><span class="c">:</span><span class="v">${esc(m.name||'')}</span><span class="k">পদবী</span><span class="c">:</span><span class="v">${esc(m.desig||'সাধারণ সদস্য')}</span><span class="k">সদস্য আইডি</span><span class="c">:</span><span class="v id">${esc(idNo(m))}</span><span class="k">ফোন</span><span class="c">:</span><span class="v">${esc(m.phone||'—')}</span><span class="k">রক্তের গ্রুপ</span><span class="c">:</span><span class="v">${esc(m.blood||'—')}</span><span class="k">যোগদান</span><span class="c">:</span><span class="v" style="font-weight:600">${esc(idDate(m))}</span></div>
  <div class="a sig">অধিকৃত স্বাক্ষর</div>
  <svg class="a seal" viewBox="0 0 150 150" aria-hidden="true"><circle cx="75" cy="75" r="72" fill="#fff" fill-opacity=".85" stroke="#1b3fae" stroke-width="3"/><circle cx="75" cy="75" r="52" fill="none" stroke="#1b3fae" stroke-width="2"/><path id="sp${m.id}" d="M18 75a57 57 0 1 1 114 0" fill="none"/><text font-size="13" font-weight="700" fill="#1b3fae"><textPath href="#sp${m.id}" startOffset="50%" text-anchor="middle">নির্ভরতা ফাউন্ডেশন</textPath></text><image href="${esc(lg)}" x="45" y="45" width="60" height="60"/><text x="75" y="128" font-size="11" text-anchor="middle" font-weight="700" fill="#1b3fae">★ ${FC.addr} ★</text></svg></div>`;
- const back=`<div class="idc idb1" translate="no"><div class="a" style="inset:0;background:linear-gradient(180deg,#fff,#eef4fc)"></div>
+ const back=`<div class="nfc idb1" translate="no"><div class="a" style="inset:0;background:linear-gradient(180deg,#fff,#eef4fc)"></div>
  <svg class="bg" viewBox="0 0 540 860" aria-hidden="true"><path d="M0 0H540V150Q400 215 0 160Z" fill="#0b3b86"/><path d="M0 160Q300 215 540 150V170Q300 240 0 180Z" fill="#1b9a2e"/><path d="M0 790Q150 782 280 762T540 700V860H0Z" fill="#0b3b86"/><path d="M0 778Q150 766 290 744T540 686V702Q420 752 280 774T0 800Z" fill="#1b9a2e"/><path d="M490 690c36-26 48-62 44-98-27 18-50 50-44 98z" fill="#1b9a2e" opacity=".9"/></svg>
  <div class="a h1">নির্ভরতা ফাউন্ডেশন</div><div class="a h2">${FC.slogan}</div>
  <div class="a pill" style="top:196px">আমাদের সম্পর্কে</div>
  <div class="a tx" style="top:250px">নির্ভরতা ফাউন্ডেশন একটি অ-লাভজনক সামাজিক সংগঠন, যা সমাজকল্যাণ, শিক্ষা, স্বাস্থ্য ও কমিউনিটি উন্নয়নের জন্য কাজ করে।</div>
  <div class="a pill" style="top:372px">সদস্যের জন্য নির্দেশনা</div>
  <div class="a ck"><div><i></i><span>এই পরিচয়পত্রটি অ-হস্তান্তরযোগ্য।</span></div><div><i></i><span>সকল কার্যক্রমে এই কার্ড প্রদর্শন করুন।</span></div><div><i></i><span>কার্ডের অপব্যবহার কঠোরভাবে নিষিদ্ধ।</span></div><div><i></i><span>কার্ড হারালে/নষ্ট হলে, দ্রুত আমাদের সাথে যোগাযোগ করুন।</span></div></div>
- <div class="a qr idqr" data-t="Nirbhorota Foundation | ${esc(idNo(m))} | ${esc(m.name||'')}"></div><i class="a vb"></i>
+ <div class="a qr idqr" data-t="Nirbhorota Foundation | ${esc(idNo(m))} | ${esc(m.name||'')} | ${esc(m.phone||'')}"></div><i class="a vb"></i>
  <div class="a sl">${FC.pledge}</div>
  <div class="a ft"><div><b>✉</b>${FC.mail}</div><div><b>⌖</b>${FC.addr}</div></div></div>`;
  return {front,back}}
 const idPair=m=>{const c=idCardHtml(m);return `<div class="idpair"><div class="idw">${c.front}</div><div class="idw">${c.back}</div></div>`};
 function idFit(root){(root||document).querySelectorAll('.idw').forEach(w=>{const c=w.firstElementChild;if(!c)return;const s=Math.min(1,(w.clientWidth||340)/540);c.style.transform=`scale(${s})`;w.style.height=Math.round(860*s)+'px'})}
-async function idQr(root){const q=[...(root||document).querySelectorAll('.idqr')].filter(x=>!x.firstChild);if(!q.length)return;try{await loadJS(IDQR);q.forEach(n=>{try{new QRCode(n,{text:n.dataset.t,width:200,height:200,correctLevel:QRCode.CorrectLevel.M})}catch(e){}})}catch(e){}}
-function idDraftFor(m){if(!idDraft||idDraft.mid!==m.id)idDraft={mid:m.id,phone:m.phone||'',blood:m.blood||'',addr:m.addr||'',photo:m.photo||'',dirty:0};return idDraft}
-function idForm(m,pf){const d=idDraftFor(m);
+function idQrImg(t){const u=unescape(encodeURIComponent(t));for(let v=2;v<=20;v++){try{const q=new QRLIB(v,QRLIB_L);q.addData(u);q.make();const n=q.getModuleCount(),k=8,B=2,c=document.createElement('canvas');c.width=c.height=(n+2*B)*k;const g=c.getContext('2d');g.fillStyle='#fff';g.fillRect(0,0,c.width,c.height);g.fillStyle='#000';for(let r=0;r<n;r++)for(let x=0;x<n;x++)if(q.isDark(r,x))g.fillRect((x+B)*k,(r+B)*k,k,k);return c.toDataURL('image/png')}catch(e){}}return''}
+async function idQr(root){[...(root||document).querySelectorAll('.idqr')].filter(x=>!x.firstChild).forEach(n=>{const u=idQrImg(n.dataset.t);if(u){const im=new Image();im.src=u;im.alt='QR';n.appendChild(im)}})}
+const PI=[['fname',"Father's name",60],['mname',"Mother's name",60],['addr','Address',80],['country','Country (now living in)',40]],PK=['name','desig','phone','blood','fname','mname','addr','country'];
+function idDraftFor(m){if(!idDraft||idDraft.mid!==m.id){idDraft={mid:m.id,photo:m.photo||'',dirty:0};PK.forEach(k=>idDraft[k]=m[k]||'')}return idDraft}
+function idForm(m,pf){const d=idDraftFor(m),ad=pf!=='im',fl=(k,lb,ex)=>`<label class="f"><span>${lb}</span><input id="${pf}-${k}" value="${esc(d[k])}" ${ex||''}></label>`;
  return `<div class="idf" data-pf="${pf}"><div class="idpe"><div class="pv" id="${pf}pv">${d.photo?`<img src="${esc(d.photo)}" alt="">`:IDSIL}</div><div class="bt"><label class="btn g" style="cursor:pointer;margin:0">Choose photo<input type="file" accept="image/*" id="${pf}file" hidden></label><button class="btn g" type="button" id="${pf}rm"${d.photo?'':' hidden'}>Remove photo</button></div></div>
- <label class="f"><span>Phone</span><input id="${pf}ph" type="tel" value="${esc(d.phone)}" maxlength="20"></label>
- <label class="f"><span>Blood group</span><select id="${pf}bl"><option value="">—</option>${BLD.map(b=>`<option${b===d.blood?' selected':''}>${b}</option>`).join('')}</select></label>
- <label class="f"><span>Address</span><input id="${pf}ad" value="${esc(d.addr)}" maxlength="80" placeholder="Village / Upazila"></label>
+ ${ad?fl('name','Name *','maxlength="60" autocomplete="off"')+fl('desig','Designation','maxlength="40" placeholder="সাধারণ সদস্য"'):''}
+ ${PI.slice(0,2).map(([k,l,n])=>fl(k,l,'maxlength="'+n+'"')).join('')}
+ ${fl('phone','Phone *','type="tel" maxlength="20"')}
+ <label class="f"><span>Blood group</span><select id="${pf}-blood"><option value="">—</option>${BLD.map(b=>`<option${b===d.blood?' selected':''}>${b}</option>`).join('')}</select></label>
+ ${PI.slice(2).map(([k,l,n])=>fl(k,l,'maxlength="'+n+'"')).join('')}
  <button class="btn" type="button" id="${pf}sv" style="width:100%">Save info</button></div>`}
 function idPhotoFile(f,cb){if(!f)return;const r=new FileReader();r.onload=()=>{const im=new Image();im.onload=()=>{const W=360,H=400,c=document.createElement('canvas');c.width=W;c.height=H;const g=c.getContext('2d');g.fillStyle='#fff';g.fillRect(0,0,W,H);const s=Math.max(W/im.width,H/im.height),w=im.width*s,h=im.height*s;g.imageSmoothingQuality='high';g.drawImage(im,(W-w)/2,(H-h)/2*0.7,w,h);cb(c.toDataURL('image/jpeg',.82))};im.onerror=()=>alert('Could not read this image.');im.src=r.result};r.readAsDataURL(f)}
 function idBind(root,pf,getM,after){const g=s=>root.querySelector('#'+pf+s);if(!g('sv'))return;const d=()=>idDraftFor(getM());
  const pv=()=>{g('pv').innerHTML=d().photo?`<img src="${esc(d().photo)}" alt="">`:IDSIL;g('rm').hidden=!d().photo};
  g('file').onchange=e=>idPhotoFile(e.target.files[0],u=>{d().photo=u;d().dirty=1;pv();e.target.value=''});
  g('rm').onclick=()=>{d().photo='';d().dirty=1;pv()};
- [['ph','phone'],['bl','blood'],['ad','addr']].forEach(([i,k])=>{g(i).oninput=g(i).onchange=()=>{d()[k]=g(i).value;d().dirty=1}});
- g('sv').onclick=async()=>{const m=getM(),v=d(),ph=(v.phone||'').trim();if(!ph)return alert('Phone number is required.');
-  const b=g('sv');b.disabled=true;try{await db.doc('members/'+m.id).update({phone:ph,blood:v.blood||'',addr:(v.addr||'').trim(),photo:v.photo||''});v.dirty=0;idDraft=null;if(role==='admin')logAct('edit','members',m.name+' · ID card info');toast('Saved ✔');after&&after()}catch(e){alert('Could not save: '+(e.message||e.code))}b.disabled=false}}
+ PK.forEach(k=>{const el=g('-'+k);if(!el)return;el.oninput=el.onchange=()=>{d()[k]=el.value;d().dirty=1}});
+ g('sv').onclick=async()=>{const m=getM(),v=d(),t=k=>(v[k]||'').trim();if(!t('phone'))return alert('Phone number is required.');if(canW&&!t('name'))return alert('Name is required.');
+  const b=g('sv');b.disabled=true;try{const up={phone:t('phone'),blood:v.blood||'',fname:t('fname'),mname:t('mname'),addr:t('addr'),country:t('country'),photo:v.photo||''};if(canW){up.name=t('name');up.desig=t('desig')}
+   await db.doc('members/'+m.id).update(up);v.dirty=0;idDraft=null;if(canW)logAct('edit','members',up.name+' · profile info');toast('Saved ✔');after&&after()}catch(e){alert('Could not save: '+(e.message||e.code))}b.disabled=false}}
 async function idExport(m,kind){try{await loadJS(H2C);if(kind==='pdf')await loadJS(JSP);await idQr(document.body);
  const h=document.createElement('div');h.style.cssText='position:fixed;left:-10000px;top:0;display:flex;gap:40px;padding:20px;background:#fff';const c=idCardHtml(m);h.innerHTML=`<div>${c.front}</div><div>${c.back}</div>`;document.body.appendChild(h);
- try{await idQr(h);await new Promise(r=>setTimeout(r,250));const cs=[];for(const n of h.querySelectorAll('.idc'))cs.push(await html2canvas(n,{scale:2,backgroundColor:null,useCORS:true,logging:false}));
+ try{await idQr(h);await new Promise(r=>setTimeout(r,250));const cs=[];for(const n of h.querySelectorAll('.nfc'))cs.push(await html2canvas(n,{scale:2,backgroundColor:null,useCORS:true,logging:false}));
   const name='id-card-'+(m.code||m.id);
   if(kind==='pdf'){const {jsPDF}=window.jspdf,doc=new jsPDF({unit:'mm',format:[54,85.6],orientation:'portrait',compress:true});cs.forEach((cv,i)=>{if(i)doc.addPage([54,85.6],'portrait');doc.addImage(cv.toDataURL('image/jpeg',.95),'JPEG',0,0,54,85.6)});if(await dl(name+'.pdf',doc.output('blob')))toast('PDF downloaded ✔')}
   else{const gap=60,W=cs[0].width*2+gap*3,H=cs[0].height+gap*2,o=document.createElement('canvas');o.width=W;o.height=H;const g=o.getContext('2d');g.fillStyle='#fff';g.fillRect(0,0,W,H);cs.forEach((cv,i)=>g.drawImage(cv,gap+i*(cv.width+gap),gap));const b=await new Promise(r=>o.toBlob(r,'image/png'));if(await dl(name+'.png',b))toast('PNG downloaded ✔')}
@@ -1266,10 +2166,30 @@ function openIdCard(id){const m=M.find(x=>x.id===id);if(!m)return;idMid=id;const
   idAfter(el);idBind(el,'ia',()=>M.find(x=>x.id===idMid),()=>{draw()});$('idpng').onclick=()=>idExport(M.find(x=>x.id===idMid),'png');$('idpdf').onclick=()=>idExport(M.find(x=>x.id===idMid),'pdf');$('idclose').onclick=()=>{$('idmod').hidden=true;idDraft=null};localize()};
  idDraft=null;draw();$('idmod').hidden=false;idFit(el)}
 $('eidc').onclick=()=>{if(eId)openIdCard(eId)};
+/* ---- admin: member profile page ---- */
+function showProf(id){clrSearch();if(profSel!==id)profEdit=0;profSel=id||null;idDraft=null;V='prof';Object.keys(TT).forEach(k=>$('s'+k).hidden=k!=='prof');$('ttl').textContent=TT.prof;$('hr').style.display='none';document.querySelectorAll('.nv').forEach(x=>{x.classList.remove('on');x.setAttribute('aria-current','false')});profRender();localize();scrollTo(0,0);hPush()}
+function profRender(){const el=$('sprof'),m=M.find(x=>x.id===profSel);
+ if(!m){el.innerHTML='<div class="card"><h2>Member not found</h2><button class="btn" id="pfback">Back</button></div>';$('pfback').onclick=()=>history.length>2?history.back():document.querySelector('.nv[data-v=mem]').click();return}
+ const mo=today.slice(0,7)<START?START:today.slice(0,7),n=need(m),d=dueInfo(m,mo),al=allocOf(m),mp=P.filter(p=>p.mid===m.id),tp=mp.reduce((t,p)=>t+(+p.amt||0),0)+(+m.adm||0);
+ let last=mo;for(const k in al)if(k>last)last=k;if(m.stop&&m.stop<last)last=m.stop;
+ const tl=[];if(n>0)for(let k=stMonth(m,mo),i=0;k<=last&&i<240;k=pmo(k,1),i++){if(stopped(m,k)&&!al[k])continue;const p=al[k]||0;tl.push([k,p,n>0&&p>=n?(k>mo?'a':'p'):p>0?(k>mo?'a':'h'):'d'])}
+ if(m.adm&&n>0)tl.unshift([m.since,m.adm,'m']);const lab={p:'Paid',h:'Partial',d:'Due',a:'Advance',m:'Admission fee'},hist=mp.slice().sort((a,b)=>(b.date||'').localeCompare(a.date||'')),ok=d.tot<=0;
+ const nDue=tl.filter(x=>x[2]==='d'||x[2]==='h').length,row=(k,v)=>`<div><dt>${k}</dt><dd>${v?esc(v):'—'}</dd></div>`;
+ el.innerHTML=`<div class="card"><header class="mehero"><span class="meav" style="width:72px;height:72px;overflow:hidden;font-size:28px">${m.photo?`<img src="${esc(m.photo)}" alt="" style="width:100%;height:100%;object-fit:cover">`:esc((m.name||'?').trim().charAt(0).toUpperCase())}</span><div style="flex:1;min-width:0"><h2 style="margin:0">${esc(m.name)}</h2><p class="sub" style="margin:2px 0 0">${m.code?'ID <span class="nt">'+esc(m.code)+'</span> · ':''}${m.desig?esc(m.desig)+' · ':''}<span>Monthly contribution</span> ${tk(n)}</p></div>${bdg(m.stop?'Stopped':ok?'All paid':'Due',m.stop?'':ok?'':'r')}</header>
+  <div class="pfb" style="display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0"><button class="btn g" id="pfback">Back</button><button class="btn" data-pf="inv">Invoice</button>${canW?'<button class="btn g" data-pf="pay">Chada nin</button><button class="btn g" data-pf="edit">Chada settings</button>':''}<button class="btn g" data-pf="idc">ID card</button></div></div>
+ <div class="stats"><div class="card sc"><div class="lb">Total paid</div><div class="big">${cu(tp)}</div></div><div class="card sc"><div class="lb">Total due</div><div class="big">${cu(d.tot)}</div></div><div class="card sc" style="grid-column:1/-1"><div class="lb">This month</div><div class="big">${cu(d.p)} <small style="font-size:14px;color:var(--mu)">/ ${tk(n)}</small></div><div class="bar" style="margin:10px 0 0"><div style="width:${n?Math.min(100,Math.round(d.p*100/n)):100}%"></div></div></div></div>
+ <article class="card"><div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap"><h2 style="margin:0">Personal information</h2>${canW?`<button class="btn g" data-pf="einfo" style="min-height:36px">${profEdit?'Close':'Edit info'}</button>`:''}</div>
+  ${profEdit&&canW?`<div style="margin-top:12px">${idForm(m,'pa')}</div>`:`<dl class="mpdl">${row("Father's name",m.fname)}${row("Mother's name",m.mname)}${row('Address',m.addr)}${row('Phone',m.phone)}${row('Country (now living in)',m.country)}${row('Blood group',m.blood)}${row('Joined',m.since?mlong(m.since):'')}${row('Member ID',m.code)}</dl>`}</article>
+ <article class="card"><h2>Chada status</h2><p class="sub">${ok?'All paid':`<span>${nDue}</span> <span>${nDue===1?'month due':'months due'}</span>`}</p>${tl.length?`<div class="mtl">${tl.slice().reverse().map(([k,p,f])=>`<div class="mt2 ${f}"><b>${mlong(k)}</b><span>${lab[f]}</span> <span>· ${tk(p)}</span></div>`).join('')}</div>`:'<p class="sub">No monthly contribution set.</p>'}</article>
+ <article class="card"><h2>Payment history</h2>${m.adm?`<div class="mh"><div><b>${esc(m.admDate||m.since||'')}</b><br><small style="color:var(--mu)">Admission fee</small></div><b>${tk(+m.adm)}</b></div>`:''}${hist.map(p=>`<div class="mh"><div><b>${esc(p.date||'')}</b><br><small style="color:var(--mu)">${esc(p.month||'')} ${esc(p.method||'')}${p.by?' · '+esc(p.by):''}</small></div><b>${tk(+p.amt||0)}</b></div>`).join('')||'<p class="sub">No payments yet.</p>'}</article>`;
+ if(profEdit&&canW)idBind(el,'pa',()=>M.find(x=>x.id===profSel),()=>{profEdit=0;profRender();localize()});
+ $('pfback').onclick=()=>history.length>2?history.back():document.querySelector('.nv[data-v=mem]').click()}
+$('sprof').addEventListener('click',e=>{const b=e.target.closest('[data-pf]');if(!b||!b.dataset.pf)return;if(b.closest('.idf'))return;const a=b.dataset.pf,id=profSel;
+ if(a==='inv')showInv('member',id);else if(a==='edit')openEdit(id);else if(a==='idc')openIdCard(id);else if(a==='einfo'){profEdit=profEdit?0:1;idDraft=null;profRender();localize()}else if(a==='pay')payFor(id)});
 function syncSummary(){if(role!=='admin'||!SUMld||LD.size<5)return;clearTimeout(_ss);_ss=setTimeout(()=>{const sum=a=>Math.round(a.reduce((t,x)=>t+(+x.amt||0),0)),v={collected:sum(P)+sum(AD),donations:sum(D),spent:sum(E)+sum(G),members:M.length};
  if(SUM&&SUM.collected===v.collected&&SUM.donations===v.donations&&SUM.spent===v.spent&&SUM.members===v.members)return;
  try{db.doc('summary/public').set(Object.assign(v,{updatedAt:new Date().toISOString()})).catch(()=>{})}catch(e){}},2000)}
-Object.entries({'ID Card':['ID Card','আইডি কার্ড'],'ID card':['ID card','আইডি কার্ড'],'Member ID card':['Member ID card','সদস্য আইডি কার্ড'],'Download or print your card. Keep your info up to date.':['Download or print your card. Keep your info up to date.','কার্ড ডাউনলোড বা প্রিন্ট করুন। আপনার তথ্য হালনাগাদ রাখুন।'],'My info & photo':['My info & photo','আমার তথ্য ও ছবি'],'Download PNG':['Download PNG','PNG ডাউনলোড'],'Download PDF':['Download PDF','PDF ডাউনলোড'],'Choose photo':['Choose photo','ছবি বাছাই করুন'],'Remove photo':['Remove photo','ছবি সরান'],'Blood group':['Blood group','রক্তের গ্রুপ'],'Address':['Address','ঠিকানা'],'Save info':['Save info','তথ্য সংরক্ষণ করুন'],'Edit info & photo':['Edit info & photo','তথ্য ও ছবি পরিবর্তন'],'Close':['Close','বন্ধ করুন'],'My Profile':['My Profile','আমার প্রোফাইল'],'Member profile':['Member profile','সদস্য প্রোফাইল'],'Shudhu nijer tottho dekha jabe.':['You can see only your own information.','শুধু নিজের তথ্য দেখা যাবে।'],'I am a member':['I am a member','আমি সদস্য'],'Admin access':['Admin access','অ্যাডমিন অ্যাক্সেস'],'Link your Google account to your member record. The foundation admin will check your ID and name and approve it.':['Link your Google account to your member record. The foundation admin will check your ID and name and approve it.','আপনার গুগল অ্যাকাউন্ট সদস্য রেকর্ডের সাথে যুক্ত করুন। অ্যাডমিন আপনার আইডি ও নাম মিলিয়ে অনুমোদন দেবেন।'],'Your member ID (4 digits) *':['Your member ID (4 digits) *','আপনার সদস্য আইডি (৪ সংখ্যা) *'],'Phone number you gave the foundation *':['Phone number you gave the foundation *','ফাউন্ডেশনে দেওয়া ফোন নম্বর *'],'Full name':['Full name','পুরো নাম'],'Send link request':['Send link request','লিংক অনুরোধ পাঠান'],'Sign out':['Sign out','সাইন আউট'],'Profile not available':['Profile not available','প্রোফাইল পাওয়া যায়নি'],'Your member record was not found. Please contact the foundation admin.':['Your member record was not found. Please contact the foundation admin.','আপনার সদস্য রেকর্ড পাওয়া যায়নি। অ্যাডমিনের সাথে যোগাযোগ করুন।'],'Total paid':['Total paid','মোট জমা'],'Total due':['Total due','মোট বাকি'],'This month':['This month','এই মাস'],'Monthly contribution':['Monthly contribution','মাসিক চাঁদা'],'Monthly status':['Monthly status','মাসওয়ারি অবস্থা'],'Paid':['Paid','পরিশোধিত'],'Partial':['Partial','আংশিক'],'Due':['Due','বাকি'],'Advance':['Advance','অগ্রিম'],'All paid':['All paid','সব পরিশোধিত'],'Payment history':['Payment history','জমার ইতিহাস'],'No payments yet.':['No payments yet.','এখনো কোনো জমা নেই।'],'Foundation summary':['Foundation summary','ফাউন্ডেশনের সারাংশ'],'Total received':['Total received','মোট প্রাপ্তি'],'Total spent':['Total spent','মোট খরচ'],'Balance':['Balance','ব্যালেন্স'],'Summary not available yet.':['Summary not available yet.','সারাংশ এখনো পাওয়া যায়নি।'],'Member link':['Member link','সদস্য লিংক'],'Matches member:':['Matches member:','মিলেছে সদস্য:'],'✔ phone matches':['✔ phone matches','✔ ফোন মিলেছে'],'⚠ name does not match':['⚠ name does not match','⚠ ফোন মেলেনি'],'⚠ No member with this ID':['⚠ No member with this ID','⚠ এই আইডির কোনো সদস্য নেই'],'Approve link':['Approve link','লিংক অনুমোদন'],'Decline':['Decline','বাতিল'],'Link request sent. Waiting for admin approval.':['Link request sent. Waiting for admin approval.','লিংক অনুরোধ পাঠানো হয়েছে। অ্যাডমিনের অনুমোদনের অপেক্ষা।'],'Linked. Reload the page to open your profile.':['Linked. Reload the page to open your profile.','যুক্ত হয়েছে। প্রোফাইল দেখতে পেজ রিলোড করুন।'],'You already sent an admin request.':['You already sent an admin request.','আপনি আগেই অ্যাডমিন অনুরোধ পাঠিয়েছেন।'],'Please log in first, then link your member record.':['Please log in first, then link your member record.','আগে লগইন করুন, তারপর সদস্য রেকর্ড যুক্ত করুন।'],'Role: Member. You can see your own profile.':['Role: Member. You can see your own profile.','ভূমিকা: সদস্য। আপনি শুধু নিজের প্রোফাইল দেখতে পারবেন।'],'Open my profile':['Open my profile','আমার প্রোফাইল খুলুন'],'No linked members yet.':['No linked members yet.','এখনো কোনো সদস্য যুক্ত হয়নি।'],'Members who linked their Google account to their own profile. They can only see their own data and the foundation totals.':['Members who linked their Google account to their own profile. They can only see their own data and the foundation totals.','যেসব সদস্য নিজের গুগল অ্যাকাউন্ট প্রোফাইলের সাথে যুক্ত করেছেন। তাঁরা শুধু নিজের তথ্য ও ফাউন্ডেশনের মোট হিসাব দেখতে পান।'],'Member':['Member','সদস্য'],'Updated':['Updated','হালনাগাদ']}).forEach(([k,v])=>{if(!(k in DICT))DICT[k]=v});
+Object.entries({'ID Card':['ID Card','আইডি কার্ড'],'ID card':['ID card','আইডি কার্ড'],'Member ID card':['Member ID card','সদস্য আইডি কার্ড'],'Download or print your card. Keep your info up to date.':['Download or print your card. Keep your info up to date.','কার্ড ডাউনলোড বা প্রিন্ট করুন। আপনার তথ্য হালনাগাদ রাখুন।'],'My info & photo':['My info & photo','আমার তথ্য ও ছবি'],'Download PNG':['Download PNG','PNG ডাউনলোড'],'Download PDF':['Download PDF','PDF ডাউনলোড'],'Designation':['Designation','পদবী'],'Member profile':['Member profile','সদস্য প্রোফাইল'],'Personal information':['Personal information','ব্যক্তিগত তথ্য'],"Father's name":["Father's name",'পিতার নাম'],"Mother's name":["Mother's name",'মাতার নাম'],'Country (now living in)':['Country (now living in)','বর্তমানে যে দেশে আছেন'],'Edit info':['Edit info','তথ্য সম্পাদনা'],'Chada status':['Chada status','চাঁদার অবস্থা'],'Chada settings':['Chada settings','চাঁদার সেটিং'],'Name *':['Name *','নাম *'],'Phone *':['Phone *','ফোন *'],'Profile photo':['Profile photo','প্রোফাইল ছবি'],'Name is required.':['Name is required.','নাম দিতে হবে।'],'Choose photo':['Choose photo','ছবি বাছাই করুন'],'Remove photo':['Remove photo','ছবি সরান'],'Blood group':['Blood group','রক্তের গ্রুপ'],'Address':['Address','ঠিকানা'],'Save info':['Save info','তথ্য সংরক্ষণ করুন'],'Edit info & photo':['Edit info & photo','তথ্য ও ছবি পরিবর্তন'],'Close':['Close','বন্ধ করুন'],'My Profile':['My Profile','আমার প্রোফাইল'],'Member profile':['Member profile','সদস্য প্রোফাইল'],'Shudhu nijer tottho dekha jabe.':['You can see only your own information.','শুধু নিজের তথ্য দেখা যাবে।'],'I am a member':['I am a member','আমি সদস্য'],'Admin access':['Admin access','অ্যাডমিন অ্যাক্সেস'],'Link your Google account to your member record. The foundation admin will check your ID and name and approve it.':['Link your Google account to your member record. The foundation admin will check your ID and name and approve it.','আপনার গুগল অ্যাকাউন্ট সদস্য রেকর্ডের সাথে যুক্ত করুন। অ্যাডমিন আপনার আইডি ও নাম মিলিয়ে অনুমোদন দেবেন।'],'Your member ID (4 digits) *':['Your member ID (4 digits) *','আপনার সদস্য আইডি (৪ সংখ্যা) *'],'Phone number you gave the foundation *':['Phone number you gave the foundation *','ফাউন্ডেশনে দেওয়া ফোন নম্বর *'],'Full name':['Full name','পুরো নাম'],'Send link request':['Send link request','লিংক অনুরোধ পাঠান'],'Sign out':['Sign out','সাইন আউট'],'Profile not available':['Profile not available','প্রোফাইল পাওয়া যায়নি'],'Your member record was not found. Please contact the foundation admin.':['Your member record was not found. Please contact the foundation admin.','আপনার সদস্য রেকর্ড পাওয়া যায়নি। অ্যাডমিনের সাথে যোগাযোগ করুন।'],'Total paid':['Total paid','মোট জমা'],'Total due':['Total due','মোট বাকি'],'This month':['This month','এই মাস'],'Monthly contribution':['Monthly contribution','মাসিক চাঁদা'],'Monthly status':['Monthly status','মাসওয়ারি অবস্থা'],'Paid':['Paid','পরিশোধিত'],'Partial':['Partial','আংশিক'],'Due':['Due','বাকি'],'Advance':['Advance','অগ্রিম'],'All paid':['All paid','সব পরিশোধিত'],'Payment history':['Payment history','জমার ইতিহাস'],'No payments yet.':['No payments yet.','এখনো কোনো জমা নেই।'],'Foundation summary':['Foundation summary','ফাউন্ডেশনের সারাংশ'],'Total received':['Total received','মোট প্রাপ্তি'],'Total spent':['Total spent','মোট খরচ'],'Balance':['Balance','ব্যালেন্স'],'Summary not available yet.':['Summary not available yet.','সারাংশ এখনো পাওয়া যায়নি।'],'Member link':['Member link','সদস্য লিংক'],'Matches member:':['Matches member:','মিলেছে সদস্য:'],'✔ phone matches':['✔ phone matches','✔ ফোন মিলেছে'],'⚠ name does not match':['⚠ name does not match','⚠ ফোন মেলেনি'],'⚠ No member with this ID':['⚠ No member with this ID','⚠ এই আইডির কোনো সদস্য নেই'],'Approve link':['Approve link','লিংক অনুমোদন'],'Decline':['Decline','বাতিল'],'Link request sent. Waiting for admin approval.':['Link request sent. Waiting for admin approval.','লিংক অনুরোধ পাঠানো হয়েছে। অ্যাডমিনের অনুমোদনের অপেক্ষা।'],'Linked. Reload the page to open your profile.':['Linked. Reload the page to open your profile.','যুক্ত হয়েছে। প্রোফাইল দেখতে পেজ রিলোড করুন।'],'You already sent an admin request.':['You already sent an admin request.','আপনি আগেই অ্যাডমিন অনুরোধ পাঠিয়েছেন।'],'Please log in first, then link your member record.':['Please log in first, then link your member record.','আগে লগইন করুন, তারপর সদস্য রেকর্ড যুক্ত করুন।'],'Role: Member. You can see your own profile.':['Role: Member. You can see your own profile.','ভূমিকা: সদস্য। আপনি শুধু নিজের প্রোফাইল দেখতে পারবেন।'],'Open my profile':['Open my profile','আমার প্রোফাইল খুলুন'],'No linked members yet.':['No linked members yet.','এখনো কোনো সদস্য যুক্ত হয়নি।'],'Members who linked their Google account to their own profile. They can only see their own data and the foundation totals.':['Members who linked their Google account to their own profile. They can only see their own data and the foundation totals.','যেসব সদস্য নিজের গুগল অ্যাকাউন্ট প্রোফাইলের সাথে যুক্ত করেছেন। তাঁরা শুধু নিজের তথ্য ও ফাউন্ডেশনের মোট হিসাব দেখতে পান।'],'Member':['Member','সদস্য'],'Updated':['Updated','হালনাগাদ']}).forEach(([k,v])=>{if(!(k in DICT))DICT[k]=v});
 (async()=>{try{const u=await claude.use('user');ME=u;canW=!!(u&&await u.canEdit());try{ISOWNER=!!(u&&u.isOwner&&await u.isOwner())}catch(e){}try{myId=u&&await u.id()}catch(e){}try{const pf=await u.profiles([myId]);const q=pf&&pf[myId];myName=(q&&(q.name||q.displayName))||''}catch(e){}db=await claude.use('db');role=!db?'out':canW?'admin':'viewer';
  if(!db){openGate('login');bootDone();return}
  let rl=canW?'admin':'viewer';try{if(u.role)rl=await u.role()}catch(e){}
